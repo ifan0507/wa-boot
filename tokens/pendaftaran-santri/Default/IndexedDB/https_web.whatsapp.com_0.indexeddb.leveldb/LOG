@@ -1,0 +1,1618 @@
+2025/01/12-10:52:10.072 2fe0 Creating DB D:\laragon\www\wa-boot\tokens\pendaftaran-santri\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2025/01/12-10:52:10.086 2fe0 Reusing MANIFEST D:\laragon\www\wa-boot\tokens\pendaftaran-santri\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/01/12-10:52:11.574 39c4 Level-0 table #5: started
+2025/01/12-10:52:11.581 39c4 Level-0 table #5: 15386 bytes OK
+2025/01/12-10:52:11.582 39c4 Delete type=0 #3
+2025/01/12-10:52:11.583 750 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.587 39c4 Level-0 table #7: started
+2025/01/12-10:52:11.602 39c4 Level-0 table #7: 840 bytes OK
+2025/01/12-10:52:11.605 39c4 Delete type=0 #4
+2025/01/12-10:52:11.606 2fe0 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.607 2fe0 Manual compaction at level-1 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at '\x00\x04\x00\x00\x05' @ 974 : 0
+2025/01/12-10:52:11.607 2fe0 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:11.613 2fe0 Generated table #8@1: 283 keys, 7312 bytes
+2025/01/12-10:52:11.613 2fe0 Compacted 1@1 + 1@2 files => 7312 bytes
+2025/01/12-10:52:11.616 2fe0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:11.617 2fe0 Delete type=2 #7
+2025/01/12-10:52:11.618 2fe0 Manual compaction at level-1 from '\x00\x04\x00\x00\x05' @ 974 : 0 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.618 2fe0 Level-0 table #10: started
+2025/01/12-10:52:11.629 2fe0 Level-0 table #10: 1949 bytes OK
+2025/01/12-10:52:11.631 2fe0 Delete type=2 #5
+2025/01/12-10:52:11.632 2fe0 Delete type=0 #6
+2025/01/12-10:52:11.632 750 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.632 750 Manual compaction at level-1 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0d\x01\x01\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 1068 : 1
+2025/01/12-10:52:11.632 750 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:11.636 750 Generated table #11@1: 341 keys, 8621 bytes
+2025/01/12-10:52:11.636 750 Compacted 1@1 + 1@2 files => 8621 bytes
+2025/01/12-10:52:11.638 750 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:11.639 750 Delete type=2 #10
+2025/01/12-10:52:11.642 2fe0 Manual compaction at level-1 from '\x00\x0d\x01\x01\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 1068 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.643 2fe0 Level-0 table #13: started
+2025/01/12-10:52:11.658 2fe0 Level-0 table #13: 3336 bytes OK
+2025/01/12-10:52:11.662 2fe0 Delete type=2 #8
+2025/01/12-10:52:11.662 2fe0 Delete type=0 #9
+2025/01/12-10:52:11.664 2fe0 Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.665 2fe0 Manual compaction at level-1 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0f\x00\x00\x05' @ 1264 : 1
+2025/01/12-10:52:11.665 2fe0 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:11.668 2fe0 Generated table #14@1: 508 keys, 11015 bytes
+2025/01/12-10:52:11.668 2fe0 Compacted 1@1 + 1@2 files => 11015 bytes
+2025/01/12-10:52:11.670 2fe0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:11.670 2fe0 Delete type=2 #13
+2025/01/12-10:52:11.672 2fe0 Manual compaction at level-1 from '\x00\x0f\x00\x00\x05' @ 1264 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.674 2fe0 Level-0 table #16: started
+2025/01/12-10:52:11.687 2fe0 Level-0 table #16: 252 bytes OK
+2025/01/12-10:52:11.689 2fe0 Delete type=2 #11
+2025/01/12-10:52:11.689 2fe0 Delete type=0 #12
+2025/01/12-10:52:11.689 2fe0 Manual compaction at level-0 from '\x00\x07\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.689 2fe0 Manual compaction at level-1 from '\x00\x07\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at '\x00\x07\x00\x00\x05' @ 1284 : 0
+2025/01/12-10:52:11.689 2fe0 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:11.692 2fe0 Generated table #17@1: 502 keys, 10854 bytes
+2025/01/12-10:52:11.692 2fe0 Compacted 1@1 + 1@2 files => 10854 bytes
+2025/01/12-10:52:11.694 2fe0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:11.694 2fe0 Delete type=2 #16
+2025/01/12-10:52:11.694 2fe0 Manual compaction at level-1 from '\x00\x07\x00\x00\x05' @ 1284 : 0 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.695 2fe0 Level-0 table #19: started
+2025/01/12-10:52:11.705 2fe0 Level-0 table #19: 249 bytes OK
+2025/01/12-10:52:11.707 2fe0 Delete type=2 #14
+2025/01/12-10:52:11.707 2fe0 Delete type=0 #15
+2025/01/12-10:52:11.707 2fe0 Manual compaction at level-0 from '\x00\x08\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.708 2fe0 Manual compaction at level-1 from '\x00\x08\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at '\x00\x08\x00\x00\x05' @ 1290 : 0
+2025/01/12-10:52:11.708 2fe0 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:11.711 2fe0 Generated table #20@1: 496 keys, 10855 bytes
+2025/01/12-10:52:11.711 2fe0 Compacted 1@1 + 1@2 files => 10855 bytes
+2025/01/12-10:52:11.716 2fe0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:11.716 2fe0 Delete type=2 #19
+2025/01/12-10:52:11.716 2fe0 Manual compaction at level-1 from '\x00\x08\x00\x00\x05' @ 1290 : 0 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.717 2fe0 Level-0 table #22: started
+2025/01/12-10:52:11.733 2fe0 Level-0 table #22: 249 bytes OK
+2025/01/12-10:52:11.734 2fe0 Delete type=2 #17
+2025/01/12-10:52:11.734 2fe0 Delete type=0 #18
+2025/01/12-10:52:11.735 2fe0 Manual compaction at level-0 from '\x00\x09\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0a\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.735 2fe0 Manual compaction at level-1 from '\x00\x09\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0a\x00\x00\x00' @ 0 : 0; will stop at '\x00\x09\x00\x00\x05' @ 1296 : 0
+2025/01/12-10:52:11.735 2fe0 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:11.738 2fe0 Generated table #23@1: 490 keys, 10529 bytes
+2025/01/12-10:52:11.738 2fe0 Compacted 1@1 + 1@2 files => 10529 bytes
+2025/01/12-10:52:11.739 2fe0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:11.739 2fe0 Delete type=2 #22
+2025/01/12-10:52:11.739 2fe0 Manual compaction at level-1 from '\x00\x09\x00\x00\x05' @ 1296 : 0 .. '\x00\x0a\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.740 2fe0 Level-0 table #25: started
+2025/01/12-10:52:11.749 2fe0 Level-0 table #25: 249 bytes OK
+2025/01/12-10:52:11.750 2fe0 Delete type=2 #20
+2025/01/12-10:52:11.750 2fe0 Delete type=0 #21
+2025/01/12-10:52:11.752 2fe0 Manual compaction at level-0 from '\x00\x0a\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0b\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.752 2fe0 Manual compaction at level-1 from '\x00\x0a\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0b\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0a\x00\x00\x05' @ 1302 : 0
+2025/01/12-10:52:11.752 2fe0 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:11.754 2fe0 Generated table #26@1: 484 keys, 10512 bytes
+2025/01/12-10:52:11.755 2fe0 Compacted 1@1 + 1@2 files => 10512 bytes
+2025/01/12-10:52:11.755 2fe0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:11.755 2fe0 Delete type=2 #25
+2025/01/12-10:52:11.756 2fe0 Manual compaction at level-1 from '\x00\x0a\x00\x00\x05' @ 1302 : 0 .. '\x00\x0b\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.756 2fe0 Level-0 table #28: started
+2025/01/12-10:52:11.766 2fe0 Level-0 table #28: 251 bytes OK
+2025/01/12-10:52:11.767 2fe0 Delete type=2 #23
+2025/01/12-10:52:11.767 2fe0 Delete type=0 #24
+2025/01/12-10:52:11.768 2fe0 Manual compaction at level-0 from '\x00\x0b\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0c\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.768 2fe0 Manual compaction at level-1 from '\x00\x0b\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0c\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0b\x00\x00\x05' @ 1308 : 0
+2025/01/12-10:52:11.768 2fe0 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:11.771 2fe0 Generated table #29@1: 478 keys, 10382 bytes
+2025/01/12-10:52:11.771 2fe0 Compacted 1@1 + 1@2 files => 10382 bytes
+2025/01/12-10:52:11.772 2fe0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:11.772 2fe0 Delete type=2 #28
+2025/01/12-10:52:11.772 2fe0 Manual compaction at level-1 from '\x00\x0b\x00\x00\x05' @ 1308 : 0 .. '\x00\x0c\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.773 2fe0 Level-0 table #31: started
+2025/01/12-10:52:11.781 2fe0 Level-0 table #31: 249 bytes OK
+2025/01/12-10:52:11.783 2fe0 Delete type=2 #26
+2025/01/12-10:52:11.783 2fe0 Delete type=0 #27
+2025/01/12-10:52:11.784 2fe0 Manual compaction at level-0 from '\x00\x0c\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0d\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.784 2fe0 Manual compaction at level-1 from '\x00\x0c\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0d\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0c\x00\x00\x05' @ 1314 : 0
+2025/01/12-10:52:11.784 2fe0 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:11.786 2fe0 Generated table #32@1: 472 keys, 10534 bytes
+2025/01/12-10:52:11.787 2fe0 Compacted 1@1 + 1@2 files => 10534 bytes
+2025/01/12-10:52:11.791 2fe0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:11.791 2fe0 Delete type=2 #31
+2025/01/12-10:52:11.792 2fe0 Manual compaction at level-1 from '\x00\x0c\x00\x00\x05' @ 1314 : 0 .. '\x00\x0d\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.793 750 Level-0 table #34: started
+2025/01/12-10:52:11.805 750 Level-0 table #34: 1190 bytes OK
+2025/01/12-10:52:11.806 750 Delete type=2 #29
+2025/01/12-10:52:11.806 750 Delete type=0 #30
+2025/01/12-10:52:11.807 2fe0 Manual compaction at level-0 from '\x00\x0f\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x10\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:11.807 2fe0 Manual compaction at level-1 from '\x00\x0f\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x10\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0f\x00\x00\x05' @ 1434 : 0
+2025/01/12-10:52:11.807 2fe0 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:11.809 2fe0 Generated table #35@1: 352 keys, 8573 bytes
+2025/01/12-10:52:11.810 2fe0 Compacted 1@1 + 1@2 files => 8573 bytes
+2025/01/12-10:52:11.810 2fe0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:11.811 2fe0 Delete type=2 #34
+2025/01/12-10:52:11.811 2fe0 Manual compaction at level-1 from '\x00\x0f\x00\x00\x05' @ 1434 : 0 .. '\x00\x10\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:52:25.734 750 Level-0 table #37: started
+2025/01/12-10:52:25.761 750 Level-0 table #37: 967336 bytes OK
+2025/01/12-10:52:25.763 750 Delete type=2 #32
+2025/01/12-10:52:25.763 750 Delete type=0 #33
+2025/01/12-10:52:26.098 750 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:26.132 750 Generated table #38@1: 12723 keys, 451835 bytes
+2025/01/12-10:52:26.132 750 Compacted 1@1 + 1@2 files => 451835 bytes
+2025/01/12-10:52:26.133 750 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:26.134 750 Delete type=2 #35
+2025/01/12-10:52:26.134 750 Delete type=2 #37
+2025/01/12-10:52:29.599 2fe0 Level-0 table #40: started
+2025/01/12-10:52:29.629 2fe0 Level-0 table #40: 1303367 bytes OK
+2025/01/12-10:52:29.630 2fe0 Delete type=0 #36
+2025/01/12-10:52:29.654 750 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:29.689 750 Generated table #41@1: 24562 keys, 1309922 bytes
+2025/01/12-10:52:29.689 750 Compacted 1@1 + 1@2 files => 1309922 bytes
+2025/01/12-10:52:29.689 750 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:29.690 750 Delete type=2 #40
+2025/01/12-10:52:31.138 750 Level-0 table #43: started
+2025/01/12-10:52:31.160 750 Level-0 table #43: 1104759 bytes OK
+2025/01/12-10:52:31.161 750 Delete type=2 #38
+2025/01/12-10:52:31.161 750 Delete type=0 #39
+2025/01/12-10:52:31.164 750 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:31.216 750 Generated table #44@1: 27786 keys, 1785938 bytes
+2025/01/12-10:52:31.216 750 Compacted 1@1 + 1@2 files => 1785938 bytes
+2025/01/12-10:52:31.217 750 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/01/12-10:52:33.894 750 Level-0 table #46: started
+2025/01/12-10:52:33.917 750 Level-0 table #46: 1276732 bytes OK
+2025/01/12-10:52:33.918 750 Delete type=2 #41
+2025/01/12-10:52:33.919 750 Delete type=0 #42
+2025/01/12-10:52:33.919 750 Delete type=2 #43
+2025/01/12-10:52:33.925 2fe0 Compacting 1@1 + 1@2 files
+2025/01/12-10:52:33.983 2fe0 Generated table #47@1: 26123 keys, 2191345 bytes
+2025/01/12-10:52:33.996 2fe0 Generated table #48@1: 8513 keys, 385542 bytes
+2025/01/12-10:52:33.996 2fe0 Compacted 1@1 + 1@2 files => 2576887 bytes
+2025/01/12-10:52:33.996 2fe0 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/01/12-10:52:33.997 2fe0 Delete type=2 #44
+2025/01/12-10:52:33.997 2fe0 Delete type=2 #46
+2025/01/12-10:52:34.503 750 Level-0 table #50: started
+2025/01/12-10:52:34.533 750 Level-0 table #50: 1115584 bytes OK
+2025/01/12-10:52:34.535 750 Delete type=0 #45
+2025/01/12-10:52:34.539 3100 Compacting 1@1 + 2@2 files
+2025/01/12-10:52:34.588 3100 Generated table #51@1: 30565 keys, 2192664 bytes
+2025/01/12-10:52:34.609 3100 Generated table #52@1: 12505 keys, 843932 bytes
+2025/01/12-10:52:34.609 3100 Compacted 1@1 + 2@2 files => 3036596 bytes
+2025/01/12-10:52:34.610 3100 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/01/12-10:52:35.258 750 Level-0 table #54: started
+2025/01/12-10:52:35.279 750 Level-0 table #54: 1023090 bytes OK
+2025/01/12-10:52:35.280 750 Delete type=2 #47
+2025/01/12-10:52:35.280 750 Delete type=2 #48
+2025/01/12-10:52:35.280 750 Delete type=0 #49
+2025/01/12-10:52:35.280 750 Delete type=2 #50
+2025/01/12-10:52:35.283 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:52:35.335 750 Generated table #55@1: 35765 keys, 2199917 bytes
+2025/01/12-10:52:35.366 750 Generated table #56@1: 18952 keys, 1411827 bytes
+2025/01/12-10:52:35.366 750 Compacted 1@1 + 2@2 files => 3611744 bytes
+2025/01/12-10:52:35.367 750 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/01/12-10:52:35.597 750 Level-0 table #58: started
+2025/01/12-10:52:35.623 750 Level-0 table #58: 1222751 bytes OK
+2025/01/12-10:52:35.625 750 Delete type=2 #51
+2025/01/12-10:52:35.625 750 Delete type=2 #52
+2025/01/12-10:52:35.625 750 Delete type=0 #53
+2025/01/12-10:52:35.625 750 Delete type=2 #54
+2025/01/12-10:52:35.626 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:52:35.687 750 Generated table #59@1: 50319 keys, 2210478 bytes
+2025/01/12-10:52:35.738 750 Generated table #60@1: 25502 keys, 2194772 bytes
+2025/01/12-10:52:35.779 750 Generated table #61@1: 3016 keys, 95850 bytes
+2025/01/12-10:52:35.780 750 Compacted 1@1 + 2@2 files => 4501100 bytes
+2025/01/12-10:52:35.780 750 compacted to: files[ 0 0 3 0 0 0 0 ]
+2025/01/12-10:52:36.062 2fe0 Level-0 table #63: started
+2025/01/12-10:52:36.083 2fe0 Level-0 table #63: 1243133 bytes OK
+2025/01/12-10:52:36.085 2fe0 Delete type=2 #55
+2025/01/12-10:52:36.085 2fe0 Delete type=2 #56
+2025/01/12-10:52:36.085 2fe0 Delete type=0 #57
+2025/01/12-10:52:36.085 2fe0 Delete type=2 #58
+2025/01/12-10:52:36.236 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:52:36.323 750 Generated table #64@1: 46822 keys, 2213232 bytes
+2025/01/12-10:52:36.355 750 Generated table #65@1: 20045 keys, 1953967 bytes
+2025/01/12-10:52:36.355 750 Compacted 1@1 + 2@2 files => 4167199 bytes
+2025/01/12-10:52:36.356 750 compacted to: files[ 0 0 3 0 0 0 0 ]
+2025/01/12-10:52:36.356 750 Delete type=2 #59
+2025/01/12-10:52:36.356 750 Delete type=2 #60
+2025/01/12-10:52:36.356 750 Delete type=2 #63
+2025/01/12-10:52:42.593 750 Level-0 table #67: started
+2025/01/12-10:52:42.627 750 Level-0 table #67: 1079496 bytes OK
+2025/01/12-10:52:42.629 750 Delete type=0 #62
+2025/01/12-10:52:43.296 750 Compacting 1@1 + 3@2 files
+2025/01/12-10:52:43.365 750 Generated table #68@1: 46929 keys, 2214350 bytes
+2025/01/12-10:52:43.407 750 Generated table #69@1: 24611 keys, 2192706 bytes
+2025/01/12-10:52:43.413 750 Generated table #70@1: 3606 keys, 79860 bytes
+2025/01/12-10:52:43.413 750 Compacted 1@1 + 3@2 files => 4486916 bytes
+2025/01/12-10:52:43.414 750 compacted to: files[ 0 0 3 0 0 0 0 ]
+2025/01/12-10:52:43.415 750 Delete type=2 #61
+2025/01/12-10:52:43.415 750 Delete type=2 #64
+2025/01/12-10:52:43.415 750 Delete type=2 #65
+2025/01/12-10:52:43.415 750 Delete type=2 #67
+2025/01/12-10:52:58.833 3100 Level-0 table #72: started
+2025/01/12-10:52:58.882 3100 Level-0 table #72: 1089419 bytes OK
+2025/01/12-10:52:58.885 3100 Delete type=0 #66
+2025/01/12-10:52:59.891 750 Compacting 1@1 + 3@2 files
+2025/01/12-10:53:00.026 750 Generated table #73@1: 47326 keys, 2216769 bytes
+2025/01/12-10:53:00.074 750 Generated table #74@1: 23643 keys, 2191943 bytes
+2025/01/12-10:53:00.086 750 Generated table #75@1: 17538 keys, 489292 bytes
+2025/01/12-10:53:00.086 750 Compacted 1@1 + 3@2 files => 4898004 bytes
+2025/01/12-10:53:00.087 750 compacted to: files[ 0 0 3 0 0 0 0 ]
+2025/01/12-10:53:00.087 750 Delete type=2 #68
+2025/01/12-10:53:00.087 750 Delete type=2 #69
+2025/01/12-10:53:00.088 750 Delete type=2 #70
+2025/01/12-10:53:00.088 750 Delete type=2 #72
+2025/01/12-10:53:03.103 750 Level-0 table #77: started
+2025/01/12-10:53:03.125 750 Level-0 table #77: 1377576 bytes OK
+2025/01/12-10:53:03.127 750 Delete type=0 #71
+2025/01/12-10:53:03.132 750 Compacting 1@1 + 3@2 files
+2025/01/12-10:53:03.195 750 Generated table #78@1: 47628 keys, 2215114 bytes
+2025/01/12-10:53:03.232 750 Generated table #79@1: 13026 keys, 2167290 bytes
+2025/01/12-10:53:03.277 750 Generated table #80@1: 38867 keys, 1830701 bytes
+2025/01/12-10:53:03.277 750 Compacted 1@1 + 3@2 files => 6213105 bytes
+2025/01/12-10:53:03.278 750 compacted to: files[ 0 0 3 0 0 0 0 ]
+2025/01/12-10:53:03.278 750 Delete type=2 #73
+2025/01/12-10:53:03.278 750 Delete type=2 #74
+2025/01/12-10:53:03.278 750 Delete type=2 #75
+2025/01/12-10:53:03.278 750 Delete type=2 #77
+2025/01/12-10:53:03.280 750 Level-0 table #82: started
+2025/01/12-10:53:03.299 750 Level-0 table #82: 1319223 bytes OK
+2025/01/12-10:53:03.300 750 Delete type=0 #76
+2025/01/12-10:53:03.303 750 Compacting 1@1 + 3@2 files
+2025/01/12-10:53:03.351 750 Generated table #83@1: 45923 keys, 2211951 bytes
+2025/01/12-10:53:03.380 750 Generated table #84@1: 18894 keys, 2176963 bytes
+2025/01/12-10:53:03.419 750 Generated table #85@1: 17582 keys, 2206705 bytes
+2025/01/12-10:53:03.419 750 Level-0 table #87: started
+2025/01/12-10:53:03.437 750 Level-0 table #87: 1295558 bytes OK
+2025/01/12-10:53:03.438 750 Delete type=0 #81
+2025/01/12-10:53:03.466 750 Generated table #88@1: 27072 keys, 925963 bytes
+2025/01/12-10:53:03.466 750 Compacted 1@1 + 3@2 files => 7521582 bytes
+2025/01/12-10:53:03.467 750 compacted to: files[ 1 0 4 0 0 0 0 ]
+2025/01/12-10:53:03.467 750 Delete type=2 #78
+2025/01/12-10:53:03.467 750 Delete type=2 #79
+2025/01/12-10:53:03.467 750 Delete type=2 #80
+2025/01/12-10:53:03.467 750 Delete type=2 #82
+2025/01/12-10:53:03.469 3100 Moved #87 to level-1 1295558 bytes OK: files[ 0 1 4 0 0 0 0 ]
+2025/01/12-10:53:03.471 750 Compacting 1@1 + 3@2 files
+2025/01/12-10:53:03.519 750 Generated table #89@1: 43544 keys, 2209901 bytes
+2025/01/12-10:53:03.553 750 Generated table #90@1: 26916 keys, 2184573 bytes
+2025/01/12-10:53:03.555 750 Level-0 table #93: started
+2025/01/12-10:53:03.574 750 Level-0 table #93: 1225695 bytes OK
+2025/01/12-10:53:03.576 750 Delete type=0 #86
+2025/01/12-10:53:03.635 750 Generated table #91@1: 6995 keys, 2170109 bytes
+2025/01/12-10:53:03.667 750 Generated table #94@1: 16048 keys, 1312536 bytes
+2025/01/12-10:53:03.667 750 Compacted 1@1 + 3@2 files => 7877119 bytes
+2025/01/12-10:53:03.668 750 compacted to: files[ 1 0 5 0 0 0 0 ]
+2025/01/12-10:53:03.669 750 Moved #93 to level-1 1225695 bytes OK: files[ 0 1 5 0 0 0 0 ]
+2025/01/12-10:53:03.678 750 Compacting 1@1 + 5@2 files
+2025/01/12-10:53:03.730 750 Generated table #95@1: 44755 keys, 2209336 bytes
+2025/01/12-10:53:03.856 750 Generated table #96@1: 31859 keys, 2189280 bytes
+2025/01/12-10:53:03.884 750 Generated table #97@1: 2879 keys, 2161710 bytes
+2025/01/12-10:53:03.930 750 Generated table #98@1: 20137 keys, 2237180 bytes
+2025/01/12-10:53:03.963 750 Generated table #99@1: 32809 keys, 1220356 bytes
+2025/01/12-10:53:03.963 750 Compacted 1@1 + 5@2 files => 10017862 bytes
+2025/01/12-10:53:03.964 750 compacted to: files[ 0 0 5 0 0 0 0 ]
+2025/01/12-10:53:03.964 750 Delete type=2 #83
+2025/01/12-10:53:03.964 750 Delete type=2 #84
+2025/01/12-10:53:03.964 750 Delete type=2 #85
+2025/01/12-10:53:03.965 750 Delete type=2 #87
+2025/01/12-10:53:04.045 750 Level-0 table #101: started
+2025/01/12-10:53:04.066 750 Level-0 table #101: 795677 bytes OK
+2025/01/12-10:53:04.067 750 Delete type=2 #88
+2025/01/12-10:53:04.067 750 Delete type=2 #89
+2025/01/12-10:53:04.067 750 Delete type=2 #90
+2025/01/12-10:53:04.067 750 Delete type=2 #91
+2025/01/12-10:53:04.067 750 Delete type=0 #92
+2025/01/12-10:53:04.067 750 Delete type=2 #93
+2025/01/12-10:53:04.067 750 Delete type=2 #94
+2025/01/12-10:53:04.070 750 Compacting 1@1 + 5@2 files
+2025/01/12-10:53:04.240 750 Generated table #102@1: 47071 keys, 2216633 bytes
+2025/01/12-10:53:04.275 750 Generated table #103@1: 7582 keys, 2162011 bytes
+2025/01/12-10:53:04.312 750 Generated table #104@1: 7780 keys, 2169994 bytes
+2025/01/12-10:53:04.374 750 Generated table #105@1: 35106 keys, 2244993 bytes
+2025/01/12-10:53:04.386 750 Generated table #106@1: 19125 keys, 463889 bytes
+2025/01/12-10:53:04.387 750 Compacted 1@1 + 5@2 files => 9257520 bytes
+2025/01/12-10:53:04.388 750 compacted to: files[ 0 0 5 0 0 0 0 ]
+2025/01/12-10:53:04.388 750 Delete type=2 #95
+2025/01/12-10:53:04.388 750 Delete type=2 #96
+2025/01/12-10:53:04.388 750 Delete type=2 #97
+2025/01/12-10:53:04.388 750 Delete type=2 #98
+2025/01/12-10:53:04.388 750 Delete type=2 #99
+2025/01/12-10:53:04.388 750 Delete type=2 #101
+2025/01/12-10:53:07.134 750 Level-0 table #108: started
+2025/01/12-10:53:07.153 750 Level-0 table #108: 1022458 bytes OK
+2025/01/12-10:53:07.155 750 Delete type=0 #100
+2025/01/12-10:53:07.157 750 Compacting 1@1 + 5@2 files
+2025/01/12-10:53:07.206 750 Generated table #109@1: 47368 keys, 2214142 bytes
+2025/01/12-10:53:07.232 750 Generated table #110@1: 11147 keys, 2166627 bytes
+2025/01/12-10:53:07.260 750 Generated table #111@1: 5068 keys, 2164786 bytes
+2025/01/12-10:53:07.322 750 Generated table #112@1: 36156 keys, 2254005 bytes
+2025/01/12-10:53:07.345 750 Generated table #113@1: 21685 keys, 720001 bytes
+2025/01/12-10:53:07.345 750 Compacted 1@1 + 5@2 files => 9519561 bytes
+2025/01/12-10:53:07.346 750 compacted to: files[ 0 0 5 0 0 0 0 ]
+2025/01/12-10:53:07.346 750 Delete type=2 #102
+2025/01/12-10:53:07.346 750 Delete type=2 #103
+2025/01/12-10:53:07.346 750 Delete type=2 #104
+2025/01/12-10:53:07.346 750 Delete type=2 #105
+2025/01/12-10:53:07.346 750 Delete type=2 #106
+2025/01/12-10:53:07.347 750 Delete type=2 #108
+2025/01/12-10:53:16.621 750 Level-0 table #115: started
+2025/01/12-10:53:16.678 750 Level-0 table #115: 1088339 bytes OK
+2025/01/12-10:53:16.679 750 Delete type=0 #107
+2025/01/12-10:53:17.720 750 Compacting 1@1 + 5@2 files
+2025/01/12-10:53:17.820 750 Generated table #116@1: 47135 keys, 2217008 bytes
+2025/01/12-10:53:17.846 750 Generated table #117@1: 9812 keys, 2166245 bytes
+2025/01/12-10:53:17.872 750 Generated table #118@1: 6152 keys, 2166075 bytes
+2025/01/12-10:53:17.940 750 Generated table #119@1: 36195 keys, 2252854 bytes
+2025/01/12-10:53:17.964 750 Generated table #120@1: 24134 keys, 773176 bytes
+2025/01/12-10:53:17.965 750 Compacted 1@1 + 5@2 files => 9575358 bytes
+2025/01/12-10:53:17.965 750 compacted to: files[ 0 0 5 0 0 0 0 ]
+2025/01/12-10:53:17.966 750 Delete type=2 #109
+2025/01/12-10:53:17.966 750 Delete type=2 #110
+2025/01/12-10:53:17.966 750 Delete type=2 #111
+2025/01/12-10:53:17.966 750 Delete type=2 #112
+2025/01/12-10:53:17.966 750 Delete type=2 #113
+2025/01/12-10:53:17.966 750 Delete type=2 #115
+2025/01/12-10:53:29.337 750 Level-0 table #122: started
+2025/01/12-10:53:29.363 750 Level-0 table #122: 1217630 bytes OK
+2025/01/12-10:53:29.364 750 Delete type=0 #114
+2025/01/12-10:53:29.367 750 Compacting 1@1 + 5@2 files
+2025/01/12-10:53:29.455 750 Generated table #123@1: 47018 keys, 2214519 bytes
+2025/01/12-10:53:29.502 750 Generated table #124@1: 13586 keys, 2170830 bytes
+2025/01/12-10:53:29.538 750 Generated table #125@1: 3064 keys, 2161339 bytes
+2025/01/12-10:53:29.538 750 Level-0 table #127: started
+2025/01/12-10:53:29.562 750 Level-0 table #127: 1352183 bytes OK
+2025/01/12-10:53:29.563 750 Delete type=0 #121
+2025/01/12-10:53:29.622 750 Generated table #128@1: 22439 keys, 2280922 bytes
+2025/01/12-10:53:29.678 750 Generated table #129@1: 51038 keys, 1749725 bytes
+2025/01/12-10:53:29.679 750 Compacted 1@1 + 5@2 files => 10577335 bytes
+2025/01/12-10:53:29.679 750 compacted to: files[ 1 0 5 0 0 0 0 ]
+2025/01/12-10:53:29.680 750 Delete type=2 #122
+2025/01/12-10:53:29.681 2fe0 Moved #127 to level-1 1352183 bytes OK: files[ 0 1 5 0 0 0 0 ]
+2025/01/12-10:53:29.682 2fe0 Compacting 1@1 + 4@2 files
+2025/01/12-10:53:29.715 2fe0 Level-0 table #132: started
+2025/01/12-10:53:29.738 2fe0 Level-0 table #132: 1469913 bytes OK
+2025/01/12-10:53:29.739 2fe0 Delete type=0 #126
+2025/01/12-10:53:29.766 2fe0 Generated table #130@1: 46065 keys, 2212715 bytes
+2025/01/12-10:53:29.801 2fe0 Generated table #133@1: 20403 keys, 2175819 bytes
+2025/01/12-10:53:29.828 2fe0 Generated table #134@1: 2933 keys, 2163292 bytes
+2025/01/12-10:53:29.871 2fe0 Generated table #135@1: 12135 keys, 2188935 bytes
+2025/01/12-10:53:29.886 2fe0 Level-0 table #138: started
+2025/01/12-10:53:29.911 2fe0 Level-0 table #138: 1306763 bytes OK
+2025/01/12-10:53:29.912 2fe0 Delete type=0 #131
+2025/01/12-10:53:29.933 2fe0 Generated table #136@1: 15253 keys, 1451871 bytes
+2025/01/12-10:53:29.933 2fe0 Compacted 1@1 + 4@2 files => 10192632 bytes
+2025/01/12-10:53:29.934 2fe0 compacted to: files[ 2 0 6 0 0 0 0 ]
+2025/01/12-10:53:29.934 2fe0 Compacting 2@0 + 0@1 files
+2025/01/12-10:53:29.967 2fe0 Generated table #139@0: 15441 keys, 2169929 bytes
+2025/01/12-10:53:29.985 2fe0 Generated table #140@0: 7309 keys, 610713 bytes
+2025/01/12-10:53:29.985 2fe0 Compacted 2@0 + 0@1 files => 2780642 bytes
+2025/01/12-10:53:29.986 2fe0 compacted to: files[ 0 2 6 0 0 0 0 ]
+2025/01/12-10:53:29.986 2fe0 Delete type=2 #123
+2025/01/12-10:53:29.986 2fe0 Delete type=2 #124
+2025/01/12-10:53:29.986 2fe0 Delete type=2 #125
+2025/01/12-10:53:29.986 2fe0 Delete type=2 #127
+2025/01/12-10:53:29.986 2fe0 Delete type=2 #128
+2025/01/12-10:53:29.990 2fe0 Compacting 1@1 + 3@2 files
+2025/01/12-10:53:30.031 2fe0 Generated table #141@1: 12678 keys, 2186359 bytes
+2025/01/12-10:53:30.066 2fe0 Level-0 table #144: started
+2025/01/12-10:53:30.085 2fe0 Level-0 table #144: 1195524 bytes OK
+2025/01/12-10:53:30.086 2fe0 Delete type=2 #132
+2025/01/12-10:53:30.086 2fe0 Delete type=0 #137
+2025/01/12-10:53:30.086 2fe0 Delete type=2 #138
+2025/01/12-10:53:30.115 2fe0 Generated table #142@1: 25334 keys, 2260749 bytes
+2025/01/12-10:53:30.176 2fe0 Generated table #145@1: 47723 keys, 1548300 bytes
+2025/01/12-10:53:30.176 2fe0 Compacted 1@1 + 3@2 files => 5995408 bytes
+2025/01/12-10:53:30.177 2fe0 compacted to: files[ 1 1 6 0 0 0 0 ]
+2025/01/12-10:53:30.178 2fe0 Delete type=2 #116
+2025/01/12-10:53:30.178 2fe0 Delete type=2 #117
+2025/01/12-10:53:30.178 2fe0 Delete type=2 #118
+2025/01/12-10:53:30.178 2fe0 Delete type=2 #119
+2025/01/12-10:53:30.178 2fe0 Delete type=2 #120
+2025/01/12-10:53:30.180 2fe0 Compacting 1@0 + 1@1 files
+2025/01/12-10:53:30.237 2fe0 Generated table #146@0: 19337 keys, 2174771 bytes
+2025/01/12-10:53:30.261 2fe0 Generated table #147@0: 6257 keys, 1164742 bytes
+2025/01/12-10:53:30.261 2fe0 Compacted 1@0 + 1@1 files => 3339513 bytes
+2025/01/12-10:53:30.261 2fe0 compacted to: files[ 0 2 6 0 0 0 0 ]
+2025/01/12-10:53:30.262 2fe0 Delete type=2 #129
+2025/01/12-10:53:30.262 2fe0 Delete type=2 #135
+2025/01/12-10:53:30.262 2fe0 Delete type=2 #136
+2025/01/12-10:53:30.262 2fe0 Delete type=2 #139
+2025/01/12-10:53:30.262 2fe0 Delete type=2 #140
+2025/01/12-10:53:30.262 2fe0 Delete type=2 #144
+2025/01/12-10:53:30.331 2fe0 Level-0 table #149: started
+2025/01/12-10:53:30.352 2fe0 Level-0 table #149: 1005148 bytes OK
+2025/01/12-10:53:30.353 2fe0 Delete type=0 #143
+2025/01/12-10:53:30.355 2fe0 Compacting 1@0 + 2@1 files
+2025/01/12-10:53:30.407 2fe0 Generated table #150@0: 37367 keys, 2195778 bytes
+2025/01/12-10:53:30.432 2fe0 Generated table #151@0: 11849 keys, 1284631 bytes
+2025/01/12-10:53:30.432 2fe0 Compacted 1@0 + 2@1 files => 3480409 bytes
+2025/01/12-10:53:30.433 2fe0 compacted to: files[ 0 2 6 0 0 0 0 ]
+2025/01/12-10:53:30.435 2fe0 Compacting 1@1 + 4@2 files
+2025/01/12-10:53:30.462 2fe0 Generated table #152@1: 2950 keys, 2164156 bytes
+2025/01/12-10:53:30.490 2fe0 Generated table #153@1: 3223 keys, 2161734 bytes
+2025/01/12-10:53:30.551 2fe0 Generated table #154@1: 28295 keys, 2260217 bytes
+2025/01/12-10:53:30.609 2fe0 Generated table #155@1: 39751 keys, 2236277 bytes
+2025/01/12-10:53:30.629 2fe0 Generated table #156@1: 26294 keys, 611070 bytes
+2025/01/12-10:53:30.630 2fe0 Compacted 1@1 + 4@2 files => 9433454 bytes
+2025/01/12-10:53:30.630 2fe0 compacted to: files[ 0 1 7 0 0 0 0 ]
+2025/01/12-10:53:30.631 2fe0 Delete type=2 #134
+2025/01/12-10:53:30.631 2fe0 Delete type=2 #141
+2025/01/12-10:53:30.631 2fe0 Delete type=2 #142
+2025/01/12-10:53:30.631 2fe0 Delete type=2 #145
+2025/01/12-10:53:30.631 2fe0 Delete type=2 #146
+2025/01/12-10:53:30.631 2fe0 Delete type=2 #147
+2025/01/12-10:53:30.631 2fe0 Delete type=2 #149
+2025/01/12-10:53:30.631 2fe0 Delete type=2 #151
+2025/01/12-10:53:30.635 750 Compacting 1@1 + 3@2 files
+2025/01/12-10:53:30.702 750 Generated table #157@1: 50985 keys, 2220246 bytes
+2025/01/12-10:53:30.736 750 Generated table #158@1: 11010 keys, 2161520 bytes
+2025/01/12-10:53:30.761 750 Generated table #159@1: 2538 keys, 2160340 bytes
+2025/01/12-10:53:30.780 750 Generated table #160@1: 2449 keys, 1553412 bytes
+2025/01/12-10:53:30.780 750 Compacted 1@1 + 3@2 files => 8095518 bytes
+2025/01/12-10:53:30.781 750 compacted to: files[ 0 0 8 0 0 0 0 ]
+2025/01/12-10:53:30.781 750 Delete type=2 #130
+2025/01/12-10:53:30.782 750 Delete type=2 #133
+2025/01/12-10:53:30.782 750 Delete type=2 #150
+2025/01/12-10:53:30.782 750 Delete type=2 #152
+2025/01/12-10:53:35.923 750 Level-0 table #162: started
+2025/01/12-10:53:35.961 750 Level-0 table #162: 838665 bytes OK
+2025/01/12-10:53:35.962 750 Delete type=0 #148
+2025/01/12-10:53:35.964 750 Compacting 1@1 + 8@2 files
+2025/01/12-10:53:36.036 750 Generated table #163@1: 48375 keys, 2217034 bytes
+2025/01/12-10:53:36.074 750 Generated table #164@1: 10591 keys, 2159975 bytes
+2025/01/12-10:53:36.115 750 Generated table #165@1: 2535 keys, 2160397 bytes
+2025/01/12-10:53:36.149 750 Generated table #166@1: 3106 keys, 2160056 bytes
+2025/01/12-10:53:36.184 750 Generated table #167@1: 12940 keys, 2179884 bytes
+2025/01/12-10:53:36.238 750 Generated table #168@1: 25562 keys, 2272835 bytes
+2025/01/12-10:53:36.292 750 Generated table #169@1: 58709 keys, 2232726 bytes
+2025/01/12-10:53:36.299 750 Generated table #170@1: 8264 keys, 193947 bytes
+2025/01/12-10:53:36.299 750 Compacted 1@1 + 8@2 files => 15576854 bytes
+2025/01/12-10:53:36.300 750 compacted to: files[ 0 0 8 0 0 0 0 ]
+2025/01/12-10:53:36.301 750 Delete type=2 #153
+2025/01/12-10:53:36.301 750 Delete type=2 #154
+2025/01/12-10:53:36.301 750 Delete type=2 #155
+2025/01/12-10:53:36.301 750 Delete type=2 #156
+2025/01/12-10:53:36.301 750 Delete type=2 #157
+2025/01/12-10:53:36.301 750 Delete type=2 #158
+2025/01/12-10:53:36.301 750 Delete type=2 #159
+2025/01/12-10:53:36.301 750 Delete type=2 #160
+2025/01/12-10:53:36.301 750 Delete type=2 #162
+2025/01/12-10:53:39.863 750 Level-0 table #172: started
+2025/01/12-10:53:39.884 750 Level-0 table #172: 1092068 bytes OK
+2025/01/12-10:53:39.886 750 Delete type=0 #161
+2025/01/12-10:53:39.889 750 Compacting 1@1 + 8@2 files
+2025/01/12-10:53:39.963 750 Generated table #173@1: 46363 keys, 2213541 bytes
+2025/01/12-10:53:39.989 750 Generated table #174@1: 17953 keys, 2169630 bytes
+2025/01/12-10:53:40.011 750 Generated table #175@1: 2473 keys, 2159967 bytes
+2025/01/12-10:53:40.046 750 Generated table #176@1: 3165 keys, 2164604 bytes
+2025/01/12-10:53:40.079 750 Generated table #177@1: 9004 keys, 2171987 bytes
+2025/01/12-10:53:40.148 750 Generated table #178@1: 26767 keys, 2269666 bytes
+2025/01/12-10:53:40.193 750 Generated table #179@1: 49219 keys, 2234785 bytes
+2025/01/12-10:53:40.209 750 Generated table #180@1: 22305 keys, 523770 bytes
+2025/01/12-10:53:40.209 750 Compacted 1@1 + 8@2 files => 15907950 bytes
+2025/01/12-10:53:40.209 750 compacted to: files[ 0 0 8 0 0 0 0 ]
+2025/01/12-10:53:40.210 750 Delete type=2 #163
+2025/01/12-10:53:40.210 750 Delete type=2 #164
+2025/01/12-10:53:40.210 750 Delete type=2 #165
+2025/01/12-10:53:40.210 750 Delete type=2 #166
+2025/01/12-10:53:40.210 750 Delete type=2 #167
+2025/01/12-10:53:40.210 750 Delete type=2 #168
+2025/01/12-10:53:40.210 750 Delete type=2 #169
+2025/01/12-10:53:40.210 750 Delete type=2 #170
+2025/01/12-10:53:40.210 750 Delete type=2 #172
+2025/01/12-10:53:54.549 750 Level-0 table #182: started
+2025/01/12-10:53:54.574 750 Level-0 table #182: 1113263 bytes OK
+2025/01/12-10:53:54.575 750 Delete type=0 #171
+2025/01/12-10:53:54.579 750 Compacting 1@1 + 8@2 files
+2025/01/12-10:53:54.652 750 Generated table #183@1: 46980 keys, 2216362 bytes
+2025/01/12-10:53:54.690 750 Generated table #184@1: 16069 keys, 2167763 bytes
+2025/01/12-10:53:54.720 750 Generated table #185@1: 2492 keys, 2161401 bytes
+2025/01/12-10:53:54.743 750 Level-0 table #188: started
+2025/01/12-10:53:54.764 750 Level-0 table #188: 1304498 bytes OK
+2025/01/12-10:53:54.766 750 Delete type=0 #181
+2025/01/12-10:53:54.776 750 Generated table #186@1: 3267 keys, 2163864 bytes
+2025/01/12-10:53:54.802 750 Generated table #189@1: 5245 keys, 2165564 bytes
+2025/01/12-10:53:54.857 750 Generated table #190@1: 28180 keys, 2265313 bytes
+2025/01/12-10:53:54.905 750 Level-0 table #193: started
+2025/01/12-10:53:54.926 750 Level-0 table #193: 1285082 bytes OK
+2025/01/12-10:53:54.927 750 Delete type=0 #187
+2025/01/12-10:53:54.933 750 Generated table #191@1: 43057 keys, 2245481 bytes
+2025/01/12-10:53:54.968 750 Generated table #194@1: 39610 keys, 1102083 bytes
+2025/01/12-10:53:54.969 750 Compacted 1@1 + 8@2 files => 16487831 bytes
+2025/01/12-10:53:54.969 750 compacted to: files[ 2 0 8 0 0 0 0 ]
+2025/01/12-10:53:54.970 750 Delete type=2 #173
+2025/01/12-10:53:54.970 750 Delete type=2 #174
+2025/01/12-10:53:54.970 750 Delete type=2 #175
+2025/01/12-10:53:54.970 750 Delete type=2 #176
+2025/01/12-10:53:54.970 750 Delete type=2 #177
+2025/01/12-10:53:54.970 750 Delete type=2 #178
+2025/01/12-10:53:54.970 750 Delete type=2 #179
+2025/01/12-10:53:54.970 750 Delete type=2 #180
+2025/01/12-10:53:54.970 750 Delete type=2 #182
+2025/01/12-10:53:54.974 750 Compacting 2@0 + 0@1 files
+2025/01/12-10:53:55.017 750 Generated table #195@0: 16770 keys, 2184479 bytes
+2025/01/12-10:53:55.028 750 Generated table #196@0: 4090 keys, 386610 bytes
+2025/01/12-10:53:55.028 750 Compacted 2@0 + 0@1 files => 2571089 bytes
+2025/01/12-10:53:55.029 750 compacted to: files[ 0 2 8 0 0 0 0 ]
+2025/01/12-10:53:55.032 750 Compacting 1@1 + 6@2 files
+2025/01/12-10:53:55.082 750 Generated table #197@1: 42598 keys, 2211322 bytes
+2025/01/12-10:53:55.083 750 Level-0 table #199: started
+2025/01/12-10:53:55.103 750 Level-0 table #199: 1363039 bytes OK
+2025/01/12-10:53:55.104 750 Delete type=2 #188
+2025/01/12-10:53:55.104 750 Delete type=0 #192
+2025/01/12-10:53:55.104 750 Delete type=2 #193
+2025/01/12-10:53:55.150 750 Generated table #200@1: 31457 keys, 2186994 bytes
+2025/01/12-10:53:55.174 750 Generated table #201@1: 2302 keys, 2157441 bytes
+2025/01/12-10:53:55.198 750 Generated table #202@1: 2599 keys, 2161641 bytes
+2025/01/12-10:53:55.225 750 Generated table #203@1: 3220 keys, 2162743 bytes
+2025/01/12-10:53:55.266 750 Generated table #204@1: 9278 keys, 2171366 bytes
+2025/01/12-10:53:55.268 750 Level-0 table #207: started
+2025/01/12-10:53:55.295 750 Level-0 table #207: 1299789 bytes OK
+2025/01/12-10:53:55.296 750 Delete type=0 #198
+2025/01/12-10:53:55.359 750 Generated table #205@1: 27330 keys, 2268339 bytes
+2025/01/12-10:53:55.362 750 Generated table #208@1: 218 keys, 18055 bytes
+2025/01/12-10:53:55.362 750 Compacted 1@1 + 6@2 files => 15337901 bytes
+2025/01/12-10:53:55.363 750 compacted to: files[ 2 1 10 0 0 0 0 ]
+2025/01/12-10:53:55.363 750 Delete type=2 #183
+2025/01/12-10:53:55.363 750 Delete type=2 #184
+2025/01/12-10:53:55.363 750 Delete type=2 #185
+2025/01/12-10:53:55.363 750 Delete type=2 #186
+2025/01/12-10:53:55.363 750 Delete type=2 #189
+2025/01/12-10:53:55.363 750 Delete type=2 #190
+2025/01/12-10:53:55.363 750 Delete type=2 #195
+2025/01/12-10:53:55.366 2fe0 Compacting 2@0 + 1@1 files
+2025/01/12-10:53:55.407 2fe0 Generated table #209@0: 17417 keys, 2178493 bytes
+2025/01/12-10:53:55.435 2fe0 Generated table #210@0: 9715 keys, 851154 bytes
+2025/01/12-10:53:55.435 2fe0 Compacted 2@0 + 1@1 files => 3029647 bytes
+2025/01/12-10:53:55.436 2fe0 compacted to: files[ 0 2 10 0 0 0 0 ]
+2025/01/12-10:53:55.438 2fe0 Compacting 1@1 + 4@2 files
+2025/01/12-10:53:55.506 2fe0 Generated table #211@1: 26964 keys, 2269760 bytes
+2025/01/12-10:53:55.560 2fe0 Generated table #212@1: 27826 keys, 2252172 bytes
+2025/01/12-10:53:55.613 2fe0 Generated table #213@1: 65138 keys, 1956001 bytes
+2025/01/12-10:53:55.613 2fe0 Compacted 1@1 + 4@2 files => 6477933 bytes
+2025/01/12-10:53:55.614 2fe0 compacted to: files[ 0 1 9 0 0 0 0 ]
+2025/01/12-10:53:55.614 2fe0 Delete type=2 #191
+2025/01/12-10:53:55.614 2fe0 Delete type=2 #194
+2025/01/12-10:53:55.614 2fe0 Delete type=2 #196
+2025/01/12-10:53:55.614 2fe0 Delete type=2 #199
+2025/01/12-10:53:55.614 2fe0 Delete type=2 #205
+2025/01/12-10:53:55.614 2fe0 Delete type=2 #207
+2025/01/12-10:53:55.614 2fe0 Delete type=2 #208
+2025/01/12-10:53:55.614 2fe0 Delete type=2 #210
+2025/01/12-10:53:55.653 2fe0 Compacting 1@1 + 7@2 files
+2025/01/12-10:53:55.754 2fe0 Generated table #214@1: 49349 keys, 2219086 bytes
+2025/01/12-10:53:55.816 2fe0 Generated table #215@1: 36862 keys, 2193161 bytes
+2025/01/12-10:53:55.840 2fe0 Generated table #216@1: 1936 keys, 2150609 bytes
+2025/01/12-10:53:55.871 2fe0 Generated table #217@1: 2505 keys, 2161425 bytes
+2025/01/12-10:53:55.898 2fe0 Level-0 table #220: started
+2025/01/12-10:53:55.925 2fe0 Level-0 table #220: 741959 bytes OK
+2025/01/12-10:53:55.928 2fe0 Delete type=0 #206
+2025/01/12-10:53:55.936 2fe0 Generated table #218@1: 3148 keys, 2164093 bytes
+2025/01/12-10:53:55.968 2fe0 Generated table #221@1: 3170 keys, 2160294 bytes
+2025/01/12-10:53:56.003 2fe0 Generated table #222@1: 12521 keys, 2176063 bytes
+2025/01/12-10:53:56.079 2fe0 Generated table #223@1: 26275 keys, 2263105 bytes
+2025/01/12-10:53:56.079 2fe0 Compacted 1@1 + 7@2 files => 17487836 bytes
+2025/01/12-10:53:56.080 2fe0 compacted to: files[ 1 0 10 0 0 0 0 ]
+2025/01/12-10:53:56.081 2fe0 Delete type=2 #197
+2025/01/12-10:53:56.081 2fe0 Delete type=2 #200
+2025/01/12-10:53:56.081 2fe0 Delete type=2 #201
+2025/01/12-10:53:56.081 2fe0 Delete type=2 #202
+2025/01/12-10:53:56.081 2fe0 Delete type=2 #203
+2025/01/12-10:53:56.081 2fe0 Delete type=2 #204
+2025/01/12-10:53:56.081 2fe0 Delete type=2 #209
+2025/01/12-10:53:56.082 2fe0 Delete type=2 #211
+2025/01/12-10:53:56.085 750 Compacting 1@0 + 0@1 files
+2025/01/12-10:53:56.131 750 Generated table #224@0: 52067 keys, 475368 bytes
+2025/01/12-10:53:56.131 750 Compacted 1@0 + 0@1 files => 475368 bytes
+2025/01/12-10:53:56.131 750 compacted to: files[ 0 1 10 0 0 0 0 ]
+2025/01/12-10:53:56.132 750 Delete type=2 #220
+2025/01/12-10:53:56.650 750 Compacting 1@1 + 10@2 files
+2025/01/12-10:53:56.725 750 Generated table #225@1: 47543 keys, 2215613 bytes
+2025/01/12-10:53:56.751 750 Generated table #226@1: 12610 keys, 2162105 bytes
+2025/01/12-10:53:56.773 750 Generated table #227@1: 2508 keys, 2161947 bytes
+2025/01/12-10:53:56.798 750 Generated table #228@1: 2564 keys, 2160601 bytes
+2025/01/12-10:53:56.828 750 Generated table #229@1: 3535 keys, 2168225 bytes
+2025/01/12-10:53:56.853 750 Generated table #230@1: 3340 keys, 2161011 bytes
+2025/01/12-10:53:56.899 750 Generated table #231@1: 24825 keys, 2228870 bytes
+2025/01/12-10:53:56.955 750 Generated table #232@1: 25791 keys, 2271766 bytes
+2025/01/12-10:53:57.011 750 Generated table #233@1: 47262 keys, 2236524 bytes
+2025/01/12-10:53:57.044 750 Generated table #234@1: 38880 keys, 918966 bytes
+2025/01/12-10:53:57.044 750 Compacted 1@1 + 10@2 files => 20685628 bytes
+2025/01/12-10:53:57.045 750 compacted to: files[ 0 0 10 0 0 0 0 ]
+2025/01/12-10:53:57.045 750 Delete type=2 #212
+2025/01/12-10:53:57.045 750 Delete type=2 #213
+2025/01/12-10:53:57.045 750 Delete type=2 #214
+2025/01/12-10:53:57.045 750 Delete type=2 #215
+2025/01/12-10:53:57.045 750 Delete type=2 #216
+2025/01/12-10:53:57.045 750 Delete type=2 #217
+2025/01/12-10:53:57.046 750 Delete type=2 #218
+2025/01/12-10:53:57.046 750 Delete type=2 #221
+2025/01/12-10:53:57.046 750 Delete type=2 #222
+2025/01/12-10:53:57.046 750 Delete type=2 #223
+2025/01/12-10:53:57.046 750 Delete type=2 #224
+2025/01/12-10:54:04.616 750 Level-0 table #236: started
+2025/01/12-10:54:04.641 750 Level-0 table #236: 997715 bytes OK
+2025/01/12-10:54:04.643 750 Delete type=0 #219
+2025/01/12-10:54:04.647 2fe0 Compacting 1@1 + 10@2 files
+2025/01/12-10:54:04.752 2fe0 Generated table #237@1: 46752 keys, 2217042 bytes
+2025/01/12-10:54:04.792 2fe0 Generated table #238@1: 15172 keys, 2170967 bytes
+2025/01/12-10:54:04.823 2fe0 Generated table #239@1: 2441 keys, 2160283 bytes
+2025/01/12-10:54:04.855 2fe0 Generated table #240@1: 2521 keys, 2160220 bytes
+2025/01/12-10:54:04.886 2fe0 Generated table #241@1: 3593 keys, 2164526 bytes
+2025/01/12-10:54:04.916 2fe0 Generated table #242@1: 3277 keys, 2160762 bytes
+2025/01/12-10:54:04.987 2fe0 Generated table #243@1: 23873 keys, 2224662 bytes
+2025/01/12-10:54:05.031 2fe0 Generated table #244@1: 25739 keys, 2272298 bytes
+2025/01/12-10:54:05.086 2fe0 Generated table #245@1: 48821 keys, 2249111 bytes
+2025/01/12-10:54:05.117 2fe0 Generated table #246@1: 42148 keys, 1140313 bytes
+2025/01/12-10:54:05.118 2fe0 Compacted 1@1 + 10@2 files => 20920184 bytes
+2025/01/12-10:54:05.118 2fe0 compacted to: files[ 0 0 10 0 0 0 0 ]
+2025/01/12-10:54:05.119 2fe0 Delete type=2 #225
+2025/01/12-10:54:05.119 2fe0 Delete type=2 #226
+2025/01/12-10:54:05.119 2fe0 Delete type=2 #227
+2025/01/12-10:54:05.119 2fe0 Delete type=2 #228
+2025/01/12-10:54:05.119 2fe0 Delete type=2 #229
+2025/01/12-10:54:05.119 2fe0 Delete type=2 #230
+2025/01/12-10:54:05.120 2fe0 Delete type=2 #231
+2025/01/12-10:54:05.120 2fe0 Delete type=2 #232
+2025/01/12-10:54:05.120 2fe0 Delete type=2 #233
+2025/01/12-10:54:05.120 2fe0 Delete type=2 #234
+2025/01/12-10:54:05.120 2fe0 Delete type=2 #236
+2025/01/12-10:54:24.837 3100 Level-0 table #248: started
+2025/01/12-10:54:24.862 3100 Level-0 table #248: 1100363 bytes OK
+2025/01/12-10:54:24.863 3100 Delete type=0 #235
+2025/01/12-10:54:24.865 2fe0 Compacting 1@1 + 10@2 files
+2025/01/12-10:54:25.012 2fe0 Generated table #249@1: 47116 keys, 2218174 bytes
+2025/01/12-10:54:25.051 2fe0 Generated table #250@1: 15923 keys, 2170484 bytes
+2025/01/12-10:54:25.070 2fe0 Level-0 table #253: started
+2025/01/12-10:54:25.095 2fe0 Level-0 table #253: 1244776 bytes OK
+2025/01/12-10:54:25.097 2fe0 Delete type=0 #247
+2025/01/12-10:54:25.107 2fe0 Generated table #251@1: 2422 keys, 2160857 bytes
+2025/01/12-10:54:25.133 2fe0 Generated table #254@1: 2527 keys, 2160994 bytes
+2025/01/12-10:54:25.161 2fe0 Generated table #255@1: 3583 keys, 2165086 bytes
+2025/01/12-10:54:25.188 2fe0 Generated table #256@1: 3273 keys, 2164853 bytes
+2025/01/12-10:54:25.241 2fe0 Generated table #257@1: 23479 keys, 2223245 bytes
+2025/01/12-10:54:25.242 2fe0 Level-0 table #259: started
+2025/01/12-10:54:25.259 2fe0 Level-0 table #259: 1284348 bytes OK
+2025/01/12-10:54:25.261 2fe0 Delete type=0 #252
+2025/01/12-10:54:25.319 2fe0 Generated table #260@1: 25712 keys, 2271288 bytes
+2025/01/12-10:54:25.382 2fe0 Generated table #261@1: 49283 keys, 2253383 bytes
+2025/01/12-10:54:25.429 2fe0 Generated table #262@1: 55409 keys, 1588957 bytes
+2025/01/12-10:54:25.429 2fe0 Compacted 1@1 + 10@2 files => 21377321 bytes
+2025/01/12-10:54:25.430 2fe0 compacted to: files[ 2 0 10 0 0 0 0 ]
+2025/01/12-10:54:25.430 2fe0 Delete type=2 #248
+2025/01/12-10:54:25.430 3100 Compacting 2@0 + 0@1 files
+2025/01/12-10:54:25.437 3100 Level-0 table #265: started
+2025/01/12-10:54:25.456 3100 Level-0 table #265: 1318634 bytes OK
+2025/01/12-10:54:25.458 3100 Delete type=0 #258
+2025/01/12-10:54:25.490 3100 Generated table #263@0: 18753 keys, 2189832 bytes
+2025/01/12-10:54:25.499 3100 Generated table #266@0: 3463 keys, 339728 bytes
+2025/01/12-10:54:25.499 3100 Compacted 2@0 + 0@1 files => 2529560 bytes
+2025/01/12-10:54:25.500 3100 compacted to: files[ 1 2 10 0 0 0 0 ]
+2025/01/12-10:54:25.501 3100 Delete type=2 #253
+2025/01/12-10:54:25.501 3100 Delete type=2 #259
+2025/01/12-10:54:25.501 3100 Compacting 1@0 + 2@1 files
+2025/01/12-10:54:25.545 3100 Generated table #267@0: 21267 keys, 2183111 bytes
+2025/01/12-10:54:25.582 3100 Generated table #268@0: 12331 keys, 1659681 bytes
+2025/01/12-10:54:25.582 3100 Compacted 1@0 + 2@1 files => 3842792 bytes
+2025/01/12-10:54:25.582 3100 compacted to: files[ 0 2 10 0 0 0 0 ]
+2025/01/12-10:54:25.584 2fe0 Compacting 1@1 + 6@2 files
+2025/01/12-10:54:25.609 2fe0 Generated table #269@1: 2552 keys, 2163714 bytes
+2025/01/12-10:54:25.616 2fe0 Level-0 table #272: started
+2025/01/12-10:54:25.637 2fe0 Level-0 table #272: 1279569 bytes OK
+2025/01/12-10:54:25.638 2fe0 Delete type=2 #263
+2025/01/12-10:54:25.638 2fe0 Delete type=0 #264
+2025/01/12-10:54:25.638 2fe0 Delete type=2 #265
+2025/01/12-10:54:25.638 2fe0 Delete type=2 #266
+2025/01/12-10:54:25.659 2fe0 Generated table #270@1: 3480 keys, 2165462 bytes
+2025/01/12-10:54:25.685 2fe0 Generated table #273@1: 3212 keys, 2159835 bytes
+2025/01/12-10:54:25.719 2fe0 Generated table #274@1: 17212 keys, 2183615 bytes
+2025/01/12-10:54:25.784 2fe0 Generated table #275@1: 25162 keys, 2275895 bytes
+2025/01/12-10:54:25.854 2fe0 Level-0 table #278: started
+2025/01/12-10:54:25.890 2fe0 Level-0 table #278: 1516631 bytes OK
+2025/01/12-10:54:25.892 2fe0 Delete type=2 #237
+2025/01/12-10:54:25.892 2fe0 Delete type=2 #238
+2025/01/12-10:54:25.892 2fe0 Delete type=2 #239
+2025/01/12-10:54:25.892 2fe0 Delete type=2 #240
+2025/01/12-10:54:25.892 2fe0 Delete type=2 #241
+2025/01/12-10:54:25.892 2fe0 Delete type=2 #242
+2025/01/12-10:54:25.892 2fe0 Delete type=2 #243
+2025/01/12-10:54:25.892 2fe0 Delete type=2 #244
+2025/01/12-10:54:25.892 2fe0 Delete type=2 #245
+2025/01/12-10:54:25.893 2fe0 Delete type=2 #246
+2025/01/12-10:54:25.893 2fe0 Delete type=0 #271
+2025/01/12-10:54:25.912 2fe0 Generated table #276@1: 25857 keys, 2268829 bytes
+2025/01/12-10:54:25.959 2fe0 Generated table #279@1: 42713 keys, 1685191 bytes
+2025/01/12-10:54:25.959 2fe0 Compacted 1@1 + 6@2 files => 14902541 bytes
+2025/01/12-10:54:25.960 2fe0 compacted to: files[ 2 1 11 0 0 0 0 ]
+2025/01/12-10:54:25.960 2fe0 Delete type=2 #254
+2025/01/12-10:54:25.960 2fe0 Delete type=2 #255
+2025/01/12-10:54:25.960 2fe0 Delete type=2 #256
+2025/01/12-10:54:25.960 2fe0 Delete type=2 #257
+2025/01/12-10:54:25.960 2fe0 Delete type=2 #260
+2025/01/12-10:54:25.960 2fe0 Delete type=2 #261
+2025/01/12-10:54:25.960 2fe0 Delete type=2 #268
+2025/01/12-10:54:25.963 750 Compacting 2@0 + 1@1 files
+2025/01/12-10:54:26.021 750 Generated table #280@0: 31933 keys, 2193736 bytes
+2025/01/12-10:54:26.053 750 Generated table #281@0: 9797 keys, 1522138 bytes
+2025/01/12-10:54:26.062 750 Generated table #282@0: 23 keys, 807 bytes
+2025/01/12-10:54:26.062 750 Compacted 2@0 + 1@1 files => 3716681 bytes
+2025/01/12-10:54:26.063 750 compacted to: files[ 0 3 11 0 0 0 0 ]
+2025/01/12-10:54:26.063 750 Delete type=2 #267
+2025/01/12-10:54:26.063 750 Delete type=2 #272
+2025/01/12-10:54:26.064 750 Delete type=2 #278
+2025/01/12-10:54:26.065 2fe0 Compacting 1@1 + 6@2 files
+2025/01/12-10:54:26.094 2fe0 Generated table #283@1: 3404 keys, 2165069 bytes
+2025/01/12-10:54:26.122 2fe0 Generated table #284@1: 3216 keys, 2160666 bytes
+2025/01/12-10:54:26.152 2fe0 Generated table #285@1: 3617 keys, 2160787 bytes
+2025/01/12-10:54:26.214 2fe0 Generated table #286@1: 31425 keys, 2248473 bytes
+2025/01/12-10:54:26.287 2fe0 Generated table #287@1: 25272 keys, 2272831 bytes
+2025/01/12-10:54:26.311 2fe0 Level-0 table #290: started
+2025/01/12-10:54:26.340 2fe0 Level-0 table #290: 783284 bytes OK
+2025/01/12-10:54:26.341 2fe0 Delete type=0 #277
+2025/01/12-10:54:26.367 2fe0 Generated table #288@1: 29116 keys, 2254825 bytes
+2025/01/12-10:54:26.398 2fe0 Generated table #291@1: 31351 keys, 978618 bytes
+2025/01/12-10:54:26.398 2fe0 Compacted 1@1 + 6@2 files => 14241269 bytes
+2025/01/12-10:54:26.399 2fe0 compacted to: files[ 1 2 12 0 0 0 0 ]
+2025/01/12-10:54:26.399 2fe0 Delete type=2 #270
+2025/01/12-10:54:26.399 2fe0 Delete type=2 #273
+2025/01/12-10:54:26.399 2fe0 Delete type=2 #274
+2025/01/12-10:54:26.400 2fe0 Delete type=2 #275
+2025/01/12-10:54:26.400 2fe0 Delete type=2 #276
+2025/01/12-10:54:26.400 2fe0 Delete type=2 #279
+2025/01/12-10:54:26.400 2fe0 Delete type=2 #281
+2025/01/12-10:54:26.789 750 Compacting 1@0 + 2@1 files
+2025/01/12-10:54:26.859 750 Generated table #292@0: 48016 keys, 2213521 bytes
+2025/01/12-10:54:26.864 750 Generated table #293@0: 167 keys, 112133 bytes
+2025/01/12-10:54:26.874 750 Generated table #294@0: 10562 keys, 230197 bytes
+2025/01/12-10:54:26.874 750 Compacted 1@0 + 2@1 files => 2555851 bytes
+2025/01/12-10:54:26.875 750 compacted to: files[ 0 3 12 0 0 0 0 ]
+2025/01/12-10:54:26.875 750 Delete type=2 #280
+2025/01/12-10:54:26.875 750 Delete type=2 #282
+2025/01/12-10:54:26.875 750 Delete type=2 #290
+2025/01/12-10:54:26.919 750 Expanding@1 1+5 (2213521+10878298 bytes) to 2+5 (2325654+10878298 bytes)
+2025/01/12-10:54:26.919 750 Compacting 2@1 + 5@2 files
+2025/01/12-10:54:26.997 750 Generated table #295@1: 46814 keys, 2218157 bytes
+2025/01/12-10:54:27.037 750 Generated table #296@1: 15400 keys, 2166225 bytes
+2025/01/12-10:54:27.069 750 Generated table #297@1: 2346 keys, 2158174 bytes
+2025/01/12-10:54:27.107 750 Generated table #298@1: 2588 keys, 2164121 bytes
+2025/01/12-10:54:27.135 750 Generated table #299@1: 2584 keys, 2160169 bytes
+2025/01/12-10:54:27.159 750 Generated table #300@1: 3140 keys, 1968077 bytes
+2025/01/12-10:54:27.159 750 Compacted 2@1 + 5@2 files => 12834923 bytes
+2025/01/12-10:54:27.160 750 compacted to: files[ 0 1 13 0 0 0 0 ]
+2025/01/12-10:54:27.224 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:54:27.316 750 Generated table #301@1: 73875 keys, 2243398 bytes
+2025/01/12-10:54:27.333 750 Generated table #302@1: 23440 keys, 555406 bytes
+2025/01/12-10:54:27.334 750 Compacted 1@1 + 2@2 files => 2798804 bytes
+2025/01/12-10:54:27.334 750 compacted to: files[ 0 0 13 0 0 0 0 ]
+2025/01/12-10:54:27.335 750 Delete type=2 #249
+2025/01/12-10:54:27.335 750 Delete type=2 #250
+2025/01/12-10:54:27.335 750 Delete type=2 #251
+2025/01/12-10:54:27.335 750 Delete type=2 #262
+2025/01/12-10:54:27.335 750 Delete type=2 #269
+2025/01/12-10:54:27.335 750 Delete type=2 #283
+2025/01/12-10:54:27.335 750 Delete type=2 #291
+2025/01/12-10:54:27.335 750 Delete type=2 #292
+2025/01/12-10:54:27.335 750 Delete type=2 #293
+2025/01/12-10:54:27.335 750 Delete type=2 #294
+2025/01/12-10:54:37.790 3100 Level-0 table #304: started
+2025/01/12-10:54:37.814 3100 Level-0 table #304: 1035515 bytes OK
+2025/01/12-10:54:37.816 3100 Delete type=0 #289
+2025/01/12-10:54:38.812 750 Compacting 1@0 + 0@1 files
+2025/01/12-10:54:38.852 750 Generated table #305@0: 19309 keys, 315553 bytes
+2025/01/12-10:54:38.866 750 Generated table #306@0: 7706 keys, 250072 bytes
+2025/01/12-10:54:38.866 750 Compacted 1@0 + 0@1 files => 565625 bytes
+2025/01/12-10:54:38.867 750 compacted to: files[ 0 2 13 0 0 0 0 ]
+2025/01/12-10:54:38.867 750 Delete type=2 #304
+2025/01/12-10:54:39.849 750 Compacting 1@1 + 3@2 files
+2025/01/12-10:54:39.950 750 Generated table #307@1: 28355 keys, 2253788 bytes
+2025/01/12-10:54:40.018 750 Generated table #308@1: 71810 keys, 2241503 bytes
+2025/01/12-10:54:40.043 750 Generated table #309@1: 32025 keys, 758673 bytes
+2025/01/12-10:54:40.043 750 Compacted 1@1 + 3@2 files => 5253964 bytes
+2025/01/12-10:54:40.043 750 compacted to: files[ 0 1 13 0 0 0 0 ]
+2025/01/12-10:54:40.044 750 Delete type=2 #288
+2025/01/12-10:54:40.044 750 Delete type=2 #301
+2025/01/12-10:54:40.044 750 Delete type=2 #302
+2025/01/12-10:54:40.044 750 Delete type=2 #306
+2025/01/12-10:54:51.074 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:54:51.167 750 Generated table #310@1: 46517 keys, 2216250 bytes
+2025/01/12-10:54:51.199 750 Generated table #311@1: 17568 keys, 2168233 bytes
+2025/01/12-10:54:51.202 750 Generated table #312@1: 60 keys, 77284 bytes
+2025/01/12-10:54:51.203 750 Compacted 1@1 + 2@2 files => 4461767 bytes
+2025/01/12-10:54:51.204 750 compacted to: files[ 0 0 14 0 0 0 0 ]
+2025/01/12-10:54:54.637 750 Level-0 table #314: started
+2025/01/12-10:54:54.666 750 Level-0 table #314: 1006028 bytes OK
+2025/01/12-10:54:54.668 750 Delete type=2 #295
+2025/01/12-10:54:54.668 750 Delete type=2 #296
+2025/01/12-10:54:54.668 750 Delete type=0 #303
+2025/01/12-10:54:54.668 750 Delete type=2 #305
+2025/01/12-10:54:54.756 3100 Compacting 1@0 + 0@1 files
+2025/01/12-10:54:54.814 3100 Generated table #315@0: 19589 keys, 324991 bytes
+2025/01/12-10:54:54.835 3100 Generated table #316@0: 11037 keys, 302468 bytes
+2025/01/12-10:54:54.835 3100 Compacted 1@0 + 0@1 files => 627459 bytes
+2025/01/12-10:54:54.836 3100 compacted to: files[ 0 2 14 0 0 0 0 ]
+2025/01/12-10:54:54.836 3100 Delete type=2 #314
+2025/01/12-10:54:55.835 750 Compacting 1@1 + 3@2 files
+2025/01/12-10:54:55.923 750 Generated table #317@1: 28392 keys, 2254489 bytes
+2025/01/12-10:54:55.970 750 Generated table #318@1: 67624 keys, 2236350 bytes
+2025/01/12-10:54:56.001 750 Generated table #319@1: 41166 keys, 980851 bytes
+2025/01/12-10:54:56.002 750 Compacted 1@1 + 3@2 files => 5471690 bytes
+2025/01/12-10:54:56.002 750 compacted to: files[ 0 1 14 0 0 0 0 ]
+2025/01/12-10:54:56.003 750 Delete type=2 #307
+2025/01/12-10:54:56.003 750 Delete type=2 #308
+2025/01/12-10:54:56.003 750 Delete type=2 #309
+2025/01/12-10:54:56.003 750 Delete type=2 #316
+2025/01/12-10:54:57.401 750 Level-0 table #321: started
+2025/01/12-10:54:57.424 750 Level-0 table #321: 1235175 bytes OK
+2025/01/12-10:54:57.425 750 Delete type=0 #313
+2025/01/12-10:54:57.427 750 Compacting 1@0 + 1@1 files
+2025/01/12-10:54:57.486 750 Generated table #322@0: 31486 keys, 1269134 bytes
+2025/01/12-10:54:57.493 750 Generated table #323@0: 2393 keys, 118459 bytes
+2025/01/12-10:54:57.493 750 Compacted 1@0 + 1@1 files => 1387593 bytes
+2025/01/12-10:54:57.494 750 compacted to: files[ 0 2 14 0 0 0 0 ]
+2025/01/12-10:54:57.494 750 Delete type=2 #321
+2025/01/12-10:54:57.506 750 Compacting 1@1 + 11@2 files
+2025/01/12-10:54:57.571 750 Generated table #324@1: 45348 keys, 2214185 bytes
+2025/01/12-10:54:57.616 750 Generated table #325@1: 25044 keys, 2178356 bytes
+2025/01/12-10:54:57.630 750 Level-0 table #328: started
+2025/01/12-10:54:57.649 750 Level-0 table #328: 1277167 bytes OK
+2025/01/12-10:54:57.650 750 Delete type=0 #320
+2025/01/12-10:54:57.660 750 Generated table #326@1: 2194 keys, 2157123 bytes
+2025/01/12-10:54:57.688 750 Generated table #329@1: 2648 keys, 2163966 bytes
+2025/01/12-10:54:57.709 750 Generated table #330@1: 2564 keys, 2161964 bytes
+2025/01/12-10:54:57.734 750 Generated table #331@1: 3228 keys, 2161653 bytes
+2025/01/12-10:54:57.758 750 Generated table #332@1: 3059 keys, 2162231 bytes
+2025/01/12-10:54:57.781 750 Generated table #333@1: 3704 keys, 2164154 bytes
+2025/01/12-10:54:57.781 750 Level-0 table #335: started
+2025/01/12-10:54:57.801 750 Level-0 table #335: 1242597 bytes OK
+2025/01/12-10:54:57.802 750 Delete type=0 #327
+2025/01/12-10:54:57.850 750 Generated table #336@1: 24648 keys, 2209615 bytes
+2025/01/12-10:54:57.910 750 Generated table #337@1: 24657 keys, 2277031 bytes
+2025/01/12-10:54:57.932 750 Generated table #338@1: 10660 keys, 911713 bytes
+2025/01/12-10:54:57.932 750 Compacted 1@1 + 11@2 files => 22761991 bytes
+2025/01/12-10:54:57.933 750 compacted to: files[ 2 1 14 0 0 0 0 ]
+2025/01/12-10:54:57.933 750 Delete type=2 #322
+2025/01/12-10:54:57.934 2fe0 Compacting 2@0 + 1@1 files
+2025/01/12-10:54:57.978 2fe0 Generated table #339@0: 19593 keys, 2190987 bytes
+2025/01/12-10:54:57.983 2fe0 Generated table #340@0: 893 keys, 90464 bytes
+2025/01/12-10:54:57.990 2fe0 Level-0 table #343: started
+2025/01/12-10:54:58.013 2fe0 Level-0 table #343: 1242096 bytes OK
+2025/01/12-10:54:58.014 2fe0 Delete type=0 #334
+2025/01/12-10:54:58.017 2fe0 Generated table #341@0: 4993 keys, 354553 bytes
+2025/01/12-10:54:58.018 2fe0 Compacted 2@0 + 1@1 files => 2636004 bytes
+2025/01/12-10:54:58.018 2fe0 compacted to: files[ 1 3 14 0 0 0 0 ]
+2025/01/12-10:54:58.019 2fe0 Delete type=2 #323
+2025/01/12-10:54:58.019 2fe0 Delete type=2 #328
+2025/01/12-10:54:58.019 2fe0 Delete type=2 #335
+2025/01/12-10:54:58.020 2fe0 Compacting 1@0 + 3@1 files
+2025/01/12-10:54:58.064 2fe0 Generated table #344@0: 23193 keys, 2188399 bytes
+2025/01/12-10:54:58.086 2fe0 Generated table #345@0: 8785 keys, 1215090 bytes
+2025/01/12-10:54:58.099 2fe0 Generated table #346@0: 7109 keys, 501292 bytes
+2025/01/12-10:54:58.099 2fe0 Compacted 1@0 + 3@1 files => 3904781 bytes
+2025/01/12-10:54:58.100 2fe0 compacted to: files[ 0 3 14 0 0 0 0 ]
+2025/01/12-10:54:58.100 2fe0 Delete type=2 #339
+2025/01/12-10:54:58.100 2fe0 Delete type=2 #340
+2025/01/12-10:54:58.100 2fe0 Delete type=2 #341
+2025/01/12-10:54:58.100 2fe0 Delete type=2 #343
+2025/01/12-10:54:58.103 2fe0 Compacting 1@1 + 4@2 files
+2025/01/12-10:54:58.127 2fe0 Generated table #347@1: 3055 keys, 2160986 bytes
+2025/01/12-10:54:58.157 2fe0 Generated table #348@1: 3857 keys, 2162291 bytes
+2025/01/12-10:54:58.162 2fe0 Level-0 table #351: started
+2025/01/12-10:54:58.182 2fe0 Level-0 table #351: 1332278 bytes OK
+2025/01/12-10:54:58.183 2fe0 Delete type=0 #342
+2025/01/12-10:54:58.228 2fe0 Generated table #349@1: 16056 keys, 2182975 bytes
+2025/01/12-10:54:58.296 2fe0 Generated table #352@1: 28877 keys, 2264918 bytes
+2025/01/12-10:54:58.327 2fe0 Generated table #353@1: 13008 keys, 1258452 bytes
+2025/01/12-10:54:58.327 2fe0 Compacted 1@1 + 4@2 files => 10029622 bytes
+2025/01/12-10:54:58.328 2fe0 compacted to: files[ 1 2 15 0 0 0 0 ]
+2025/01/12-10:54:58.328 2fe0 Delete type=2 #284
+2025/01/12-10:54:58.328 2fe0 Delete type=2 #285
+2025/01/12-10:54:58.328 2fe0 Delete type=2 #286
+2025/01/12-10:54:58.328 2fe0 Delete type=2 #287
+2025/01/12-10:54:58.328 2fe0 Delete type=2 #297
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #298
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #299
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #300
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #310
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #311
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #312
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #315
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #332
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #333
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #336
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #337
+2025/01/12-10:54:58.329 2fe0 Delete type=2 #345
+2025/01/12-10:54:58.335 2fe0 Compacting 1@1 + 4@2 files
+2025/01/12-10:54:58.396 2fe0 Generated table #354@1: 26324 keys, 2267691 bytes
+2025/01/12-10:54:58.474 2fe0 Generated table #355@1: 56601 keys, 2267141 bytes
+2025/01/12-10:54:58.538 2fe0 Generated table #356@1: 66126 keys, 2214151 bytes
+2025/01/12-10:54:58.544 2fe0 Generated table #357@1: 5896 keys, 141563 bytes
+2025/01/12-10:54:58.544 2fe0 Compacted 1@1 + 4@2 files => 6890546 bytes
+2025/01/12-10:54:58.545 2fe0 compacted to: files[ 1 1 15 0 0 0 0 ]
+2025/01/12-10:54:58.567 2fe0 Compacting 1@0 + 1@1 files
+2025/01/12-10:54:58.595 2fe0 Level-0 table #360: started
+2025/01/12-10:54:58.629 2fe0 Level-0 table #360: 916603 bytes OK
+2025/01/12-10:54:58.631 2fe0 Delete type=2 #317
+2025/01/12-10:54:58.631 2fe0 Delete type=2 #318
+2025/01/12-10:54:58.631 2fe0 Delete type=2 #319
+2025/01/12-10:54:58.631 2fe0 Delete type=2 #338
+2025/01/12-10:54:58.631 2fe0 Delete type=2 #346
+2025/01/12-10:54:58.631 2fe0 Delete type=0 #350
+2025/01/12-10:54:58.649 2fe0 Generated table #358@0: 26036 keys, 2185343 bytes
+2025/01/12-10:54:58.665 2fe0 Generated table #361@0: 3245 keys, 1083495 bytes
+2025/01/12-10:54:58.673 2fe0 Generated table #362@0: 2378 keys, 210080 bytes
+2025/01/12-10:54:58.673 2fe0 Compacted 1@0 + 1@1 files => 3478918 bytes
+2025/01/12-10:54:58.674 2fe0 compacted to: files[ 1 3 15 0 0 0 0 ]
+2025/01/12-10:54:58.674 2fe0 Delete type=2 #344
+2025/01/12-10:54:58.674 2fe0 Delete type=2 #351
+2025/01/12-10:54:58.675 3100 Compacting 1@0 + 3@1 files
+2025/01/12-10:54:58.727 3100 Generated table #363@0: 46904 keys, 2213013 bytes
+2025/01/12-10:54:58.738 3100 Generated table #364@0: 2641 keys, 544641 bytes
+2025/01/12-10:54:58.754 3100 Generated table #365@0: 12594 keys, 375081 bytes
+2025/01/12-10:54:58.755 3100 Compacted 1@0 + 3@1 files => 3132735 bytes
+2025/01/12-10:54:58.756 3100 compacted to: files[ 0 3 15 0 0 0 0 ]
+2025/01/12-10:54:58.757 3100 Delete type=2 #358
+2025/01/12-10:54:58.757 3100 Delete type=2 #360
+2025/01/12-10:54:58.757 3100 Delete type=2 #361
+2025/01/12-10:54:58.757 3100 Delete type=2 #362
+2025/01/12-10:54:59.171 750 Compacting 1@1 + 7@2 files
+2025/01/12-10:54:59.242 750 Generated table #366@1: 46148 keys, 2216389 bytes
+2025/01/12-10:54:59.267 750 Generated table #367@1: 19345 keys, 2170969 bytes
+2025/01/12-10:54:59.296 750 Generated table #368@1: 2199 keys, 2155454 bytes
+2025/01/12-10:54:59.328 750 Generated table #369@1: 2697 keys, 2163062 bytes
+2025/01/12-10:54:59.368 750 Generated table #370@1: 2581 keys, 2163083 bytes
+2025/01/12-10:54:59.426 750 Generated table #371@1: 2630 keys, 2160822 bytes
+2025/01/12-10:54:59.461 750 Generated table #372@1: 3456 keys, 2166206 bytes
+2025/01/12-10:54:59.479 750 Generated table #373@1: 2387 keys, 1670689 bytes
+2025/01/12-10:54:59.479 750 Compacted 1@1 + 7@2 files => 16866674 bytes
+2025/01/12-10:54:59.480 750 compacted to: files[ 0 2 16 0 0 0 0 ]
+2025/01/12-10:54:59.480 750 Delete type=2 #324
+2025/01/12-10:54:59.480 750 Delete type=2 #325
+2025/01/12-10:54:59.480 750 Delete type=2 #326
+2025/01/12-10:54:59.480 750 Delete type=2 #329
+2025/01/12-10:54:59.480 750 Delete type=2 #330
+2025/01/12-10:54:59.480 750 Delete type=2 #331
+2025/01/12-10:54:59.480 750 Delete type=2 #347
+2025/01/12-10:54:59.480 750 Delete type=2 #363
+2025/01/12-10:54:59.641 750 Compacting 1@1 + 5@2 files
+2025/01/12-10:54:59.771 750 Generated table #374@1: 24947 keys, 2273360 bytes
+2025/01/12-10:54:59.839 750 Generated table #375@1: 26072 keys, 2265220 bytes
+2025/01/12-10:54:59.909 750 Generated table #376@1: 61930 keys, 2242594 bytes
+2025/01/12-10:54:59.970 750 Generated table #377@1: 67598 keys, 1736357 bytes
+2025/01/12-10:54:59.970 750 Compacted 1@1 + 5@2 files => 8517531 bytes
+2025/01/12-10:54:59.971 750 compacted to: files[ 0 1 15 0 0 0 0 ]
+2025/01/12-10:54:59.972 750 Delete type=2 #353
+2025/01/12-10:54:59.972 750 Delete type=2 #354
+2025/01/12-10:54:59.972 750 Delete type=2 #355
+2025/01/12-10:54:59.972 750 Delete type=2 #356
+2025/01/12-10:54:59.972 750 Delete type=2 #357
+2025/01/12-10:54:59.972 750 Delete type=2 #365
+2025/01/12-10:55:00.144 750 Compacting 1@1 + 4@2 files
+2025/01/12-10:55:00.191 750 Generated table #378@1: 3002 keys, 2159245 bytes
+2025/01/12-10:55:00.214 750 Generated table #379@1: 4012 keys, 2165777 bytes
+2025/01/12-10:55:00.268 750 Generated table #380@1: 17937 keys, 2185296 bytes
+2025/01/12-10:55:00.327 750 Generated table #381@1: 28438 keys, 2267180 bytes
+2025/01/12-10:55:00.330 750 Generated table #382@1: 429 keys, 34781 bytes
+2025/01/12-10:55:00.330 750 Compacted 1@1 + 4@2 files => 8812279 bytes
+2025/01/12-10:55:00.331 750 compacted to: files[ 0 0 16 0 0 0 0 ]
+2025/01/12-10:55:00.332 750 Delete type=2 #348
+2025/01/12-10:55:00.332 750 Delete type=2 #349
+2025/01/12-10:55:00.332 750 Delete type=2 #352
+2025/01/12-10:55:00.332 750 Delete type=2 #364
+2025/01/12-10:55:00.332 750 Delete type=2 #373
+2025/01/12-10:55:13.528 750 Level-0 table #384: started
+2025/01/12-10:55:13.565 750 Level-0 table #384: 967816 bytes OK
+2025/01/12-10:55:13.567 750 Delete type=0 #359
+2025/01/12-10:55:14.609 2fe0 Compacting 1@0 + 0@1 files
+2025/01/12-10:55:14.639 2fe0 Generated table #385@0: 15344 keys, 150121 bytes
+2025/01/12-10:55:14.658 2fe0 Generated table #386@0: 12354 keys, 388091 bytes
+2025/01/12-10:55:14.658 2fe0 Compacted 1@0 + 0@1 files => 538212 bytes
+2025/01/12-10:55:14.658 2fe0 compacted to: files[ 0 2 16 0 0 0 0 ]
+2025/01/12-10:55:14.659 2fe0 Delete type=2 #384
+2025/01/12-10:55:14.685 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:55:14.779 750 Generated table #387@1: 62065 keys, 2245713 bytes
+2025/01/12-10:55:14.840 750 Generated table #388@1: 77873 keys, 2092274 bytes
+2025/01/12-10:55:14.841 750 Compacted 1@1 + 2@2 files => 4337987 bytes
+2025/01/12-10:55:14.841 750 compacted to: files[ 0 1 16 0 0 0 0 ]
+2025/01/12-10:55:14.842 750 Delete type=2 #376
+2025/01/12-10:55:14.842 750 Delete type=2 #377
+2025/01/12-10:55:14.842 750 Delete type=2 #386
+2025/01/12-10:55:15.471 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:55:15.567 750 Generated table #389@1: 46189 keys, 2216987 bytes
+2025/01/12-10:55:15.605 750 Generated table #390@1: 19597 keys, 2171294 bytes
+2025/01/12-10:55:15.607 750 Generated table #391@1: 4 keys, 10364 bytes
+2025/01/12-10:55:15.607 750 Compacted 1@1 + 2@2 files => 4398645 bytes
+2025/01/12-10:55:15.608 750 compacted to: files[ 0 0 17 0 0 0 0 ]
+2025/01/12-10:55:15.609 750 Delete type=2 #366
+2025/01/12-10:55:15.609 750 Delete type=2 #367
+2025/01/12-10:55:15.609 750 Delete type=2 #385
+2025/01/12-10:55:19.644 750 Level-0 table #393: started
+2025/01/12-10:55:19.668 750 Level-0 table #393: 1017819 bytes OK
+2025/01/12-10:55:19.669 750 Delete type=0 #383
+2025/01/12-10:55:19.919 750 Compacting 1@0 + 0@1 files
+2025/01/12-10:55:19.948 750 Generated table #394@0: 19096 keys, 442579 bytes
+2025/01/12-10:55:19.957 750 Generated table #395@0: 6919 keys, 249730 bytes
+2025/01/12-10:55:19.957 750 Compacted 1@0 + 0@1 files => 692309 bytes
+2025/01/12-10:55:19.958 750 compacted to: files[ 0 2 17 0 0 0 0 ]
+2025/01/12-10:55:19.958 750 Delete type=2 #393
+2025/01/12-10:55:19.967 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:55:20.030 750 Generated table #396@1: 62589 keys, 2246359 bytes
+2025/01/12-10:55:20.084 750 Generated table #397@1: 80758 keys, 2225471 bytes
+2025/01/12-10:55:20.088 750 Generated table #398@1: 893 keys, 23273 bytes
+2025/01/12-10:55:20.088 750 Compacted 1@1 + 2@2 files => 4495103 bytes
+2025/01/12-10:55:20.089 750 compacted to: files[ 0 1 18 0 0 0 0 ]
+2025/01/12-10:55:20.090 750 Delete type=2 #387
+2025/01/12-10:55:20.090 750 Delete type=2 #388
+2025/01/12-10:55:20.090 750 Delete type=2 #395
+2025/01/12-10:55:27.243 750 Level-0 table #400: started
+2025/01/12-10:55:27.267 750 Level-0 table #400: 1362169 bytes OK
+2025/01/12-10:55:27.269 750 Delete type=0 #392
+2025/01/12-10:55:27.271 750 Compacting 1@0 + 1@1 files
+2025/01/12-10:55:27.308 750 Generated table #401@0: 29547 keys, 1217152 bytes
+2025/01/12-10:55:27.319 750 Generated table #402@0: 7002 keys, 321074 bytes
+2025/01/12-10:55:27.319 750 Compacted 1@0 + 1@1 files => 1538226 bytes
+2025/01/12-10:55:27.320 750 compacted to: files[ 0 2 18 0 0 0 0 ]
+2025/01/12-10:55:27.320 750 Delete type=2 #394
+2025/01/12-10:55:27.320 750 Delete type=2 #400
+2025/01/12-10:55:27.328 750 Compacting 1@1 + 7@2 files
+2025/01/12-10:55:27.396 750 Generated table #403@1: 28373 keys, 2266917 bytes
+2025/01/12-10:55:27.423 750 Level-0 table #406: started
+2025/01/12-10:55:27.445 750 Level-0 table #406: 1253094 bytes OK
+2025/01/12-10:55:27.446 750 Delete type=0 #399
+2025/01/12-10:55:27.487 750 Generated table #404@1: 25011 keys, 2273457 bytes
+2025/01/12-10:55:27.543 750 Generated table #407@1: 26092 keys, 2266157 bytes
+2025/01/12-10:55:27.596 750 Level-0 table #410: started
+2025/01/12-10:55:27.626 750 Level-0 table #410: 1284605 bytes OK
+2025/01/12-10:55:27.629 750 Delete type=0 #405
+2025/01/12-10:55:27.658 750 Generated table #408@1: 64020 keys, 2259545 bytes
+2025/01/12-10:55:27.725 750 Generated table #411@1: 71122 keys, 2213253 bytes
+2025/01/12-10:55:27.743 750 Generated table #412@1: 16506 keys, 394316 bytes
+2025/01/12-10:55:27.743 750 Compacted 1@1 + 7@2 files => 11673645 bytes
+2025/01/12-10:55:27.743 750 compacted to: files[ 2 1 17 0 0 0 0 ]
+2025/01/12-10:55:27.744 750 Delete type=2 #374
+2025/01/12-10:55:27.744 750 Delete type=2 #375
+2025/01/12-10:55:27.744 750 Delete type=2 #381
+2025/01/12-10:55:27.744 750 Delete type=2 #382
+2025/01/12-10:55:27.744 750 Delete type=2 #396
+2025/01/12-10:55:27.744 750 Delete type=2 #397
+2025/01/12-10:55:27.744 750 Delete type=2 #398
+2025/01/12-10:55:27.744 750 Delete type=2 #402
+2025/01/12-10:55:27.747 3100 Compacting 2@0 + 1@1 files
+2025/01/12-10:55:27.805 3100 Generated table #413@0: 41020 keys, 2199277 bytes
+2025/01/12-10:55:27.817 3100 Level-0 table #416: started
+2025/01/12-10:55:27.839 3100 Level-0 table #416: 1303758 bytes OK
+2025/01/12-10:55:27.841 3100 Delete type=0 #409
+2025/01/12-10:55:27.846 3100 Generated table #414@0: 3225 keys, 969046 bytes
+2025/01/12-10:55:27.864 3100 Generated table #417@0: 6027 keys, 570242 bytes
+2025/01/12-10:55:27.864 3100 Compacted 2@0 + 1@1 files => 3738565 bytes
+2025/01/12-10:55:27.865 3100 compacted to: files[ 1 3 17 0 0 0 0 ]
+2025/01/12-10:55:27.865 750 Compacting 1@0 + 3@1 files
+2025/01/12-10:55:27.922 750 Generated table #418@0: 46387 keys, 2203596 bytes
+2025/01/12-10:55:27.951 750 Generated table #419@0: 5222 keys, 1978764 bytes
+2025/01/12-10:55:27.987 750 Generated table #420@0: 9126 keys, 856445 bytes
+2025/01/12-10:55:27.987 750 Compacted 1@0 + 3@1 files => 5038805 bytes
+2025/01/12-10:55:27.988 750 compacted to: files[ 0 3 17 0 0 0 0 ]
+2025/01/12-10:55:27.988 750 Delete type=2 #401
+2025/01/12-10:55:27.989 750 Delete type=2 #406
+2025/01/12-10:55:27.989 750 Delete type=2 #410
+2025/01/12-10:55:27.994 750 Compacting 1@1 + 5@2 files
+2025/01/12-10:55:28.030 750 Level-0 table #423: started
+2025/01/12-10:55:28.076 750 Level-0 table #423: 1626427 bytes OK
+2025/01/12-10:55:28.078 750 Delete type=2 #413
+2025/01/12-10:55:28.078 750 Delete type=2 #414
+2025/01/12-10:55:28.078 750 Delete type=0 #415
+2025/01/12-10:55:28.078 750 Delete type=2 #416
+2025/01/12-10:55:28.078 750 Delete type=2 #417
+2025/01/12-10:55:28.163 750 Generated table #421@1: 28310 keys, 2266343 bytes
+2025/01/12-10:55:28.237 750 Generated table #424@1: 24077 keys, 2276433 bytes
+2025/01/12-10:55:28.347 750 Generated table #425@1: 26470 keys, 2264986 bytes
+2025/01/12-10:55:28.359 750 Level-0 table #428: started
+2025/01/12-10:55:28.382 750 Level-0 table #428: 1068475 bytes OK
+2025/01/12-10:55:28.383 750 Delete type=0 #422
+2025/01/12-10:55:28.452 750 Generated table #426@1: 53850 keys, 2262399 bytes
+2025/01/12-10:55:28.539 750 Generated table #429@1: 55788 keys, 2221039 bytes
+2025/01/12-10:55:28.569 750 Generated table #430@1: 35248 keys, 839728 bytes
+2025/01/12-10:55:28.570 750 Compacted 1@1 + 5@2 files => 12130928 bytes
+2025/01/12-10:55:28.570 750 compacted to: files[ 2 2 18 0 0 0 0 ]
+2025/01/12-10:55:28.571 2fe0 Compacting 2@0 + 2@1 files
+2025/01/12-10:55:28.671 2fe0 Generated table #431@0: 57540 keys, 2220867 bytes
+2025/01/12-10:55:28.695 2fe0 Generated table #432@0: 2249 keys, 2152889 bytes
+2025/01/12-10:55:28.710 2fe0 Generated table #433@0: 4681 keys, 764528 bytes
+2025/01/12-10:55:28.725 2fe0 Generated table #434@0: 5868 keys, 452210 bytes
+2025/01/12-10:55:28.725 2fe0 Compacted 2@0 + 2@1 files => 5590494 bytes
+2025/01/12-10:55:28.725 2fe0 compacted to: files[ 0 4 18 0 0 0 0 ]
+2025/01/12-10:55:28.726 2fe0 Delete type=2 #403
+2025/01/12-10:55:28.726 2fe0 Delete type=2 #404
+2025/01/12-10:55:28.726 2fe0 Delete type=2 #407
+2025/01/12-10:55:28.726 2fe0 Delete type=2 #408
+2025/01/12-10:55:28.726 2fe0 Delete type=2 #411
+2025/01/12-10:55:28.726 2fe0 Delete type=2 #418
+2025/01/12-10:55:28.726 2fe0 Delete type=2 #419
+2025/01/12-10:55:28.726 2fe0 Delete type=2 #420
+2025/01/12-10:55:28.726 2fe0 Delete type=2 #423
+2025/01/12-10:55:28.727 2fe0 Delete type=2 #428
+2025/01/12-10:55:28.731 2fe0 Compacting 1@1 + 7@2 files
+2025/01/12-10:55:28.803 2fe0 Generated table #435@1: 28402 keys, 2266196 bytes
+2025/01/12-10:55:28.873 2fe0 Generated table #436@1: 24125 keys, 2275838 bytes
+2025/01/12-10:55:28.948 2fe0 Generated table #437@1: 26454 keys, 2266143 bytes
+2025/01/12-10:55:29.010 2fe0 Level-0 table #440: started
+2025/01/12-10:55:29.052 2fe0 Level-0 table #440: 769265 bytes OK
+2025/01/12-10:55:29.054 2fe0 Delete type=0 #427
+2025/01/12-10:55:29.063 2fe0 Generated table #438@1: 31312 keys, 2251443 bytes
+2025/01/12-10:55:29.137 2fe0 Generated table #441@1: 65517 keys, 2233851 bytes
+2025/01/12-10:55:29.220 2fe0 Generated table #442@1: 70305 keys, 1674612 bytes
+2025/01/12-10:55:29.220 2fe0 Compacted 1@1 + 7@2 files => 12968083 bytes
+2025/01/12-10:55:29.221 2fe0 compacted to: files[ 1 3 17 0 0 0 0 ]
+2025/01/12-10:55:29.221 2fe0 Delete type=2 #412
+2025/01/12-10:55:29.222 2fe0 Delete type=2 #421
+2025/01/12-10:55:29.222 2fe0 Delete type=2 #424
+2025/01/12-10:55:29.222 2fe0 Delete type=2 #425
+2025/01/12-10:55:29.222 2fe0 Delete type=2 #426
+2025/01/12-10:55:29.222 2fe0 Delete type=2 #429
+2025/01/12-10:55:29.222 2fe0 Delete type=2 #430
+2025/01/12-10:55:29.222 2fe0 Delete type=2 #434
+2025/01/12-10:55:29.375 3100 Compacting 1@0 + 3@1 files
+2025/01/12-10:55:29.468 3100 Generated table #443@0: 72583 keys, 2236451 bytes
+2025/01/12-10:55:29.489 3100 Generated table #444@0: 2181 keys, 2151023 bytes
+2025/01/12-10:55:29.510 3100 Generated table #445@0: 5044 keys, 993555 bytes
+2025/01/12-10:55:29.526 3100 Generated table #446@0: 9843 keys, 226745 bytes
+2025/01/12-10:55:29.526 3100 Compacted 1@0 + 3@1 files => 5607774 bytes
+2025/01/12-10:55:29.527 3100 compacted to: files[ 0 4 17 0 0 0 0 ]
+2025/01/12-10:55:29.527 3100 Delete type=2 #431
+2025/01/12-10:55:29.527 3100 Delete type=2 #432
+2025/01/12-10:55:29.527 3100 Delete type=2 #433
+2025/01/12-10:55:29.527 3100 Delete type=2 #440
+2025/01/12-10:55:29.871 750 Compacting 1@1 + 5@2 files
+2025/01/12-10:55:29.973 750 Generated table #447@1: 43116 keys, 2210397 bytes
+2025/01/12-10:55:30.030 750 Generated table #448@1: 26101 keys, 2179280 bytes
+2025/01/12-10:55:30.068 750 Generated table #449@1: 1774 keys, 2150276 bytes
+2025/01/12-10:55:30.103 750 Generated table #450@1: 2718 keys, 2163055 bytes
+2025/01/12-10:55:30.121 750 Generated table #451@1: 1998 keys, 1608733 bytes
+2025/01/12-10:55:30.121 750 Compacted 1@1 + 5@2 files => 10311741 bytes
+2025/01/12-10:55:30.122 750 compacted to: files[ 0 3 17 0 0 0 0 ]
+2025/01/12-10:55:30.122 750 Delete type=2 #368
+2025/01/12-10:55:30.123 750 Delete type=2 #369
+2025/01/12-10:55:30.123 750 Delete type=2 #389
+2025/01/12-10:55:30.123 750 Delete type=2 #390
+2025/01/12-10:55:30.123 750 Delete type=2 #391
+2025/01/12-10:55:30.123 750 Delete type=2 #443
+2025/01/12-10:55:30.404 750 Compacting 1@1 + 3@2 files
+2025/01/12-10:55:30.444 750 Generated table #452@1: 3090 keys, 2159303 bytes
+2025/01/12-10:55:30.482 750 Generated table #453@1: 3879 keys, 2163132 bytes
+2025/01/12-10:55:30.519 750 Generated table #454@1: 5369 keys, 2163489 bytes
+2025/01/12-10:55:30.556 750 Generated table #455@1: 17657 keys, 1023712 bytes
+2025/01/12-10:55:30.556 750 Compacted 1@1 + 3@2 files => 7509636 bytes
+2025/01/12-10:55:30.557 750 compacted to: files[ 0 2 18 0 0 0 0 ]
+2025/01/12-10:55:30.557 750 Delete type=2 #378
+2025/01/12-10:55:30.557 750 Delete type=2 #379
+2025/01/12-10:55:30.557 750 Delete type=2 #380
+2025/01/12-10:55:30.557 750 Delete type=2 #445
+2025/01/12-10:55:30.665 750 Compacting 1@1 + 5@2 files
+2025/01/12-10:55:30.728 750 Generated table #456@1: 2704 keys, 2166627 bytes
+2025/01/12-10:55:30.768 750 Generated table #457@1: 2625 keys, 2166712 bytes
+2025/01/12-10:55:30.788 750 Generated table #458@1: 2006 keys, 2148190 bytes
+2025/01/12-10:55:30.810 750 Generated table #459@1: 3056 keys, 2161602 bytes
+2025/01/12-10:55:30.832 750 Generated table #460@1: 3485 keys, 2166279 bytes
+2025/01/12-10:55:30.857 750 Generated table #461@1: 2060 keys, 1605070 bytes
+2025/01/12-10:55:30.857 750 Compacted 1@1 + 5@2 files => 12414480 bytes
+2025/01/12-10:55:30.858 750 compacted to: files[ 0 1 19 0 0 0 0 ]
+2025/01/12-10:55:30.858 750 Delete type=2 #370
+2025/01/12-10:55:30.859 750 Delete type=2 #371
+2025/01/12-10:55:30.859 750 Delete type=2 #372
+2025/01/12-10:55:30.859 750 Delete type=2 #444
+2025/01/12-10:55:30.859 750 Delete type=2 #451
+2025/01/12-10:55:30.859 750 Delete type=2 #452
+2025/01/12-10:55:30.924 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:55:31.043 750 Generated table #462@1: 65617 keys, 2242106 bytes
+2025/01/12-10:55:31.105 750 Generated table #463@1: 80043 keys, 1894606 bytes
+2025/01/12-10:55:31.105 750 Compacted 1@1 + 2@2 files => 4136712 bytes
+2025/01/12-10:55:31.108 750 compacted to: files[ 0 0 19 0 0 0 0 ]
+2025/01/12-10:55:31.109 750 Delete type=2 #441
+2025/01/12-10:55:31.109 750 Delete type=2 #442
+2025/01/12-10:55:31.109 750 Delete type=2 #446
+2025/01/12-10:55:43.878 3100 Level-0 table #465: started
+2025/01/12-10:55:43.902 3100 Level-0 table #465: 1010241 bytes OK
+2025/01/12-10:55:43.904 3100 Delete type=0 #439
+2025/01/12-10:55:44.339 750 Compacting 1@0 + 0@1 files
+2025/01/12-10:55:44.362 750 Generated table #466@0: 19626 keys, 246816 bytes
+2025/01/12-10:55:44.375 750 Generated table #467@0: 11363 keys, 311283 bytes
+2025/01/12-10:55:44.375 750 Compacted 1@0 + 0@1 files => 558099 bytes
+2025/01/12-10:55:44.376 750 compacted to: files[ 0 2 19 0 0 0 0 ]
+2025/01/12-10:55:44.408 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:55:44.481 750 Generated table #468@1: 45190 keys, 2213885 bytes
+2025/01/12-10:55:44.526 750 Generated table #469@1: 23639 keys, 2090751 bytes
+2025/01/12-10:55:44.526 750 Compacted 1@1 + 2@2 files => 4304636 bytes
+2025/01/12-10:55:44.527 750 compacted to: files[ 0 1 19 0 0 0 0 ]
+2025/01/12-10:55:44.919 750 Compacting 1@1 + 3@2 files
+2025/01/12-10:55:44.987 750 Generated table #470@1: 31252 keys, 2252301 bytes
+2025/01/12-10:55:45.046 750 Generated table #471@1: 59201 keys, 2236793 bytes
+2025/01/12-10:55:45.122 750 Generated table #472@1: 93930 keys, 2186819 bytes
+2025/01/12-10:55:45.122 750 Compacted 1@1 + 3@2 files => 6675913 bytes
+2025/01/12-10:55:45.123 750 compacted to: files[ 0 0 19 0 0 0 0 ]
+2025/01/12-10:55:45.124 750 Delete type=2 #447
+2025/01/12-10:55:45.124 750 Delete type=2 #448
+2025/01/12-10:55:45.124 750 Delete type=2 #465
+2025/01/12-10:55:45.124 750 Delete type=2 #466
+2025/01/12-10:55:45.258 750 Level-0 table #474: started
+2025/01/12-10:55:45.282 750 Level-0 table #474: 1144910 bytes OK
+2025/01/12-10:55:45.284 750 Delete type=2 #438
+2025/01/12-10:55:45.284 750 Delete type=2 #462
+2025/01/12-10:55:45.285 750 Delete type=2 #463
+2025/01/12-10:55:45.285 750 Delete type=0 #464
+2025/01/12-10:55:45.285 750 Delete type=2 #467
+2025/01/12-10:55:45.287 750 Compacting 1@0 + 0@1 files
+2025/01/12-10:55:45.310 750 Generated table #475@0: 15953 keys, 678088 bytes
+2025/01/12-10:55:45.321 750 Generated table #476@0: 4303 keys, 253643 bytes
+2025/01/12-10:55:45.321 750 Compacted 1@0 + 0@1 files => 931731 bytes
+2025/01/12-10:55:45.322 750 compacted to: files[ 0 2 19 0 0 0 0 ]
+2025/01/12-10:55:45.323 750 Delete type=2 #474
+2025/01/12-10:55:45.326 750 Compacting 1@1 + 9@2 files
+2025/01/12-10:55:45.358 750 Generated table #477@1: 3878 keys, 2162593 bytes
+2025/01/12-10:55:45.389 750 Generated table #478@1: 5373 keys, 2165587 bytes
+2025/01/12-10:55:45.441 750 Level-0 table #481: started
+2025/01/12-10:55:45.462 750 Level-0 table #481: 1423591 bytes OK
+2025/01/12-10:55:45.464 750 Delete type=0 #473
+2025/01/12-10:55:45.474 750 Generated table #479@1: 34135 keys, 2237391 bytes
+2025/01/12-10:55:45.534 750 Generated table #482@1: 25468 keys, 2275348 bytes
+2025/01/12-10:55:45.594 750 Generated table #483@1: 25205 keys, 2271103 bytes
+2025/01/12-10:55:45.608 750 Level-0 table #486: started
+2025/01/12-10:55:45.628 750 Level-0 table #486: 1293702 bytes OK
+2025/01/12-10:55:45.629 750 Delete type=0 #480
+2025/01/12-10:55:45.668 750 Generated table #484@1: 25589 keys, 2266283 bytes
+2025/01/12-10:55:45.748 750 Generated table #487@1: 71436 keys, 2270269 bytes
+2025/01/12-10:55:45.804 750 Generated table #488@1: 54521 keys, 2205332 bytes
+2025/01/12-10:55:45.846 750 Generated table #489@1: 46714 keys, 1107250 bytes
+2025/01/12-10:55:45.846 750 Compacted 1@1 + 9@2 files => 18961156 bytes
+2025/01/12-10:55:45.847 750 compacted to: files[ 2 1 19 0 0 0 0 ]
+2025/01/12-10:55:45.847 750 Delete type=2 #435
+2025/01/12-10:55:45.847 750 Delete type=2 #436
+2025/01/12-10:55:45.848 750 Delete type=2 #437
+2025/01/12-10:55:45.848 750 Delete type=2 #453
+2025/01/12-10:55:45.848 750 Delete type=2 #454
+2025/01/12-10:55:45.848 750 Delete type=2 #455
+2025/01/12-10:55:45.848 750 Delete type=2 #470
+2025/01/12-10:55:45.848 750 Delete type=2 #471
+2025/01/12-10:55:45.848 750 Delete type=2 #472
+2025/01/12-10:55:45.848 750 Delete type=2 #476
+2025/01/12-10:55:45.909 750 Compacting 2@0 + 1@1 files
+2025/01/12-10:55:45.929 750 Level-0 table #492: started
+2025/01/12-10:55:45.966 750 Level-0 table #492: 982796 bytes OK
+2025/01/12-10:55:45.968 750 Delete type=0 #485
+2025/01/12-10:55:45.997 750 Generated table #490@0: 28166 keys, 2186956 bytes
+2025/01/12-10:55:46.005 750 Generated table #493@0: 491 keys, 380926 bytes
+2025/01/12-10:55:46.027 750 Generated table #494@0: 7724 keys, 812046 bytes
+2025/01/12-10:55:46.027 750 Compacted 2@0 + 1@1 files => 3379928 bytes
+2025/01/12-10:55:46.028 750 compacted to: files[ 1 3 19 0 0 0 0 ]
+2025/01/12-10:55:46.150 3100 Compacting 1@0 + 3@1 files
+2025/01/12-10:55:46.237 3100 Generated table #495@0: 39446 keys, 2201685 bytes
+2025/01/12-10:55:46.240 3100 Generated table #496@0: 81 keys, 58030 bytes
+2025/01/12-10:55:46.280 3100 Generated table #497@0: 14687 keys, 1127638 bytes
+2025/01/12-10:55:46.280 3100 Compacted 1@0 + 3@1 files => 3387353 bytes
+2025/01/12-10:55:46.281 3100 compacted to: files[ 0 3 19 0 0 0 0 ]
+2025/01/12-10:55:46.281 3100 Delete type=2 #475
+2025/01/12-10:55:46.281 3100 Delete type=2 #481
+2025/01/12-10:55:46.282 3100 Delete type=2 #486
+2025/01/12-10:55:46.282 3100 Delete type=2 #490
+2025/01/12-10:55:46.282 3100 Delete type=2 #492
+2025/01/12-10:55:46.282 3100 Delete type=2 #493
+2025/01/12-10:55:46.282 3100 Delete type=2 #494
+2025/01/12-10:55:47.154 750 Expanding@1 1+10 (2201685+21032447 bytes) to 2+10 (2259715+21032447 bytes)
+2025/01/12-10:55:47.154 750 Compacting 2@1 + 10@2 files
+2025/01/12-10:55:47.207 750 Generated table #498@1: 45153 keys, 2214255 bytes
+2025/01/12-10:55:47.242 750 Generated table #499@1: 24621 keys, 2176256 bytes
+2025/01/12-10:55:47.264 750 Generated table #500@1: 1620 keys, 2149560 bytes
+2025/01/12-10:55:47.287 750 Generated table #501@1: 2710 keys, 2162423 bytes
+2025/01/12-10:55:47.310 750 Generated table #502@1: 2737 keys, 2165715 bytes
+2025/01/12-10:55:47.331 750 Generated table #503@1: 2677 keys, 2165652 bytes
+2025/01/12-10:55:47.351 750 Generated table #504@1: 2167 keys, 2152213 bytes
+2025/01/12-10:55:47.376 750 Generated table #505@1: 2200 keys, 2153930 bytes
+2025/01/12-10:55:47.397 750 Generated table #506@1: 3410 keys, 2162242 bytes
+2025/01/12-10:55:47.428 750 Generated table #507@1: 3511 keys, 2165406 bytes
+2025/01/12-10:55:47.442 750 Generated table #508@1: 1386 keys, 1193593 bytes
+2025/01/12-10:55:47.442 750 Compacted 2@1 + 10@2 files => 22861245 bytes
+2025/01/12-10:55:47.443 750 compacted to: files[ 0 1 20 0 0 0 0 ]
+2025/01/12-10:55:47.444 750 Delete type=2 #449
+2025/01/12-10:55:47.444 750 Delete type=2 #450
+2025/01/12-10:55:47.444 750 Delete type=2 #456
+2025/01/12-10:55:47.444 750 Delete type=2 #457
+2025/01/12-10:55:47.444 750 Delete type=2 #458
+2025/01/12-10:55:47.444 750 Delete type=2 #459
+2025/01/12-10:55:47.444 750 Delete type=2 #460
+2025/01/12-10:55:47.444 750 Delete type=2 #461
+2025/01/12-10:55:47.444 750 Delete type=2 #468
+2025/01/12-10:55:47.444 750 Delete type=2 #469
+2025/01/12-10:55:47.444 750 Delete type=2 #495
+2025/01/12-10:55:47.444 750 Delete type=2 #496
+2025/01/12-10:56:05.687 750 Compacting 1@1 + 7@2 files
+2025/01/12-10:56:05.757 750 Generated table #509@1: 3830 keys, 2162636 bytes
+2025/01/12-10:56:05.795 750 Generated table #510@1: 3501 keys, 2161112 bytes
+2025/01/12-10:56:05.856 750 Generated table #511@1: 34669 keys, 2222767 bytes
+2025/01/12-10:56:05.917 750 Generated table #512@1: 25412 keys, 2275061 bytes
+2025/01/12-10:56:05.969 750 Generated table #513@1: 23773 keys, 2276684 bytes
+2025/01/12-10:56:06.014 750 Generated table #514@1: 26430 keys, 2264551 bytes
+2025/01/12-10:56:06.094 750 Generated table #515@1: 31286 keys, 2246297 bytes
+2025/01/12-10:56:06.133 750 Generated table #516@1: 56870 keys, 1146809 bytes
+2025/01/12-10:56:06.133 750 Compacted 1@1 + 7@2 files => 16755917 bytes
+2025/01/12-10:56:06.134 750 compacted to: files[ 0 0 21 0 0 0 0 ]
+2025/01/12-10:56:06.135 750 Delete type=2 #477
+2025/01/12-10:56:06.135 750 Delete type=2 #478
+2025/01/12-10:56:06.135 750 Delete type=2 #479
+2025/01/12-10:56:06.135 750 Delete type=2 #482
+2025/01/12-10:56:06.135 750 Delete type=2 #483
+2025/01/12-10:56:06.135 750 Delete type=2 #484
+2025/01/12-10:56:06.135 750 Delete type=2 #487
+2025/01/12-10:56:06.135 750 Delete type=2 #497
+2025/01/12-10:56:08.156 750 Level-0 table #518: started
+2025/01/12-10:56:08.193 750 Level-0 table #518: 1105736 bytes OK
+2025/01/12-10:56:08.195 750 Delete type=0 #491
+2025/01/12-10:56:08.201 2fe0 Compacting 1@0 + 0@1 files
+2025/01/12-10:56:08.220 2fe0 Generated table #519@0: 18994 keys, 269251 bytes
+2025/01/12-10:56:08.232 2fe0 Generated table #520@0: 10484 keys, 352560 bytes
+2025/01/12-10:56:08.232 2fe0 Compacted 1@0 + 0@1 files => 621811 bytes
+2025/01/12-10:56:08.232 2fe0 compacted to: files[ 0 2 21 0 0 0 0 ]
+2025/01/12-10:56:08.233 2fe0 Delete type=2 #518
+2025/01/12-10:56:09.215 3100 Compacting 1@1 + 11@2 files
+2025/01/12-10:56:09.247 3100 Generated table #521@1: 2937 keys, 2158855 bytes
+2025/01/12-10:56:09.271 3100 Generated table #522@1: 3868 keys, 2162845 bytes
+2025/01/12-10:56:09.303 3100 Generated table #523@1: 16152 keys, 2183938 bytes
+2025/01/12-10:56:09.360 3100 Generated table #524@1: 30901 keys, 2254336 bytes
+2025/01/12-10:56:09.430 3100 Generated table #525@1: 25370 keys, 2274270 bytes
+2025/01/12-10:56:09.483 3100 Generated table #526@1: 25739 keys, 2269869 bytes
+2025/01/12-10:56:09.527 3100 Generated table #527@1: 25398 keys, 2266678 bytes
+2025/01/12-10:56:09.608 3100 Generated table #528@1: 75782 keys, 2269294 bytes
+2025/01/12-10:56:09.648 3100 Generated table #529@1: 45871 keys, 2207748 bytes
+2025/01/12-10:56:09.699 3100 Generated table #530@1: 66829 keys, 1586331 bytes
+2025/01/12-10:56:09.699 3100 Compacted 1@1 + 11@2 files => 21634164 bytes
+2025/01/12-10:56:09.700 3100 compacted to: files[ 0 1 20 0 0 0 0 ]
+2025/01/12-10:56:09.701 3100 Delete type=2 #488
+2025/01/12-10:56:09.701 3100 Delete type=2 #489
+2025/01/12-10:56:09.701 3100 Delete type=2 #508
+2025/01/12-10:56:09.701 3100 Delete type=2 #509
+2025/01/12-10:56:09.701 3100 Delete type=2 #510
+2025/01/12-10:56:09.701 3100 Delete type=2 #511
+2025/01/12-10:56:09.701 3100 Delete type=2 #512
+2025/01/12-10:56:09.701 3100 Delete type=2 #513
+2025/01/12-10:56:09.701 3100 Delete type=2 #514
+2025/01/12-10:56:09.701 3100 Delete type=2 #515
+2025/01/12-10:56:09.701 3100 Delete type=2 #516
+2025/01/12-10:56:09.701 3100 Delete type=2 #520
+2025/01/12-10:56:11.210 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:56:11.272 750 Generated table #531@1: 44223 keys, 2212244 bytes
+2025/01/12-10:56:11.322 750 Generated table #532@1: 27081 keys, 2188515 bytes
+2025/01/12-10:56:11.328 750 Generated table #533@1: 53 keys, 79669 bytes
+2025/01/12-10:56:11.328 750 Compacted 1@1 + 2@2 files => 4480428 bytes
+2025/01/12-10:56:11.329 750 compacted to: files[ 0 0 21 0 0 0 0 ]
+2025/01/12-10:56:14.503 3100 Level-0 table #535: started
+2025/01/12-10:56:14.551 3100 Level-0 table #535: 1017980 bytes OK
+2025/01/12-10:56:14.553 3100 Delete type=2 #498
+2025/01/12-10:56:14.553 3100 Delete type=2 #499
+2025/01/12-10:56:14.553 3100 Delete type=0 #517
+2025/01/12-10:56:14.553 3100 Delete type=2 #519
+2025/01/12-10:56:15.551 750 Compacting 1@0 + 0@1 files
+2025/01/12-10:56:15.584 750 Generated table #536@0: 19656 keys, 368558 bytes
+2025/01/12-10:56:15.591 750 Generated table #537@0: 4718 keys, 173986 bytes
+2025/01/12-10:56:15.591 750 Compacted 1@0 + 0@1 files => 542544 bytes
+2025/01/12-10:56:15.592 750 compacted to: files[ 0 2 21 0 0 0 0 ]
+2025/01/12-10:56:15.592 750 Delete type=2 #535
+2025/01/12-10:56:16.588 3100 Compacting 1@1 + 3@2 files
+2025/01/12-10:56:16.703 3100 Generated table #538@1: 76083 keys, 2265688 bytes
+2025/01/12-10:56:16.757 3100 Generated table #539@1: 43334 keys, 2206269 bytes
+2025/01/12-10:56:16.804 3100 Generated table #540@1: 72973 keys, 1732650 bytes
+2025/01/12-10:56:16.804 3100 Compacted 1@1 + 3@2 files => 6204607 bytes
+2025/01/12-10:56:16.805 3100 compacted to: files[ 0 1 21 0 0 0 0 ]
+2025/01/12-10:56:16.805 3100 Delete type=2 #528
+2025/01/12-10:56:16.805 3100 Delete type=2 #529
+2025/01/12-10:56:16.805 3100 Delete type=2 #530
+2025/01/12-10:56:16.805 3100 Delete type=2 #537
+2025/01/12-10:56:33.038 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:56:33.156 750 Generated table #541@1: 44242 keys, 2213003 bytes
+2025/01/12-10:56:33.204 750 Generated table #542@1: 28485 keys, 2183624 bytes
+2025/01/12-10:56:33.207 750 Generated table #543@1: 26 keys, 55630 bytes
+2025/01/12-10:56:33.207 750 Compacted 1@1 + 2@2 files => 4452257 bytes
+2025/01/12-10:56:33.208 750 compacted to: files[ 0 0 22 0 0 0 0 ]
+2025/01/12-10:56:33.209 750 Delete type=2 #531
+2025/01/12-10:56:33.209 750 Delete type=2 #532
+2025/01/12-10:56:33.209 750 Delete type=2 #536
+2025/01/12-10:56:36.220 750 Level-0 table #545: started
+2025/01/12-10:56:36.248 750 Level-0 table #545: 1059745 bytes OK
+2025/01/12-10:56:36.249 750 Delete type=0 #534
+2025/01/12-10:56:36.402 750 Compacting 1@0 + 0@1 files
+2025/01/12-10:56:36.429 750 Generated table #546@0: 20339 keys, 291936 bytes
+2025/01/12-10:56:36.445 750 Generated table #547@0: 13214 keys, 361225 bytes
+2025/01/12-10:56:36.445 750 Compacted 1@0 + 0@1 files => 653161 bytes
+2025/01/12-10:56:36.446 750 compacted to: files[ 0 2 22 0 0 0 0 ]
+2025/01/12-10:56:36.449 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:56:36.508 750 Generated table #548@1: 41892 keys, 2208660 bytes
+2025/01/12-10:56:36.557 750 Generated table #549@1: 33026 keys, 2189795 bytes
+2025/01/12-10:56:36.560 750 Generated table #550@1: 63 keys, 104228 bytes
+2025/01/12-10:56:36.560 750 Compacted 1@1 + 2@2 files => 4502683 bytes
+2025/01/12-10:56:36.561 750 compacted to: files[ 0 1 23 0 0 0 0 ]
+2025/01/12-10:56:36.561 750 Delete type=2 #545
+2025/01/12-10:56:36.979 750 Compacting 1@1 + 3@2 files
+2025/01/12-10:56:37.081 750 Generated table #551@1: 74441 keys, 2264232 bytes
+2025/01/12-10:56:37.146 750 Generated table #552@1: 40429 keys, 2203018 bytes
+2025/01/12-10:56:37.201 750 Generated table #553@1: 85816 keys, 2035702 bytes
+2025/01/12-10:56:37.201 750 Compacted 1@1 + 3@2 files => 6502952 bytes
+2025/01/12-10:56:37.202 750 compacted to: files[ 0 0 23 0 0 0 0 ]
+2025/01/12-10:56:37.203 750 Delete type=2 #538
+2025/01/12-10:56:37.203 750 Delete type=2 #539
+2025/01/12-10:56:37.203 750 Delete type=2 #540
+2025/01/12-10:56:37.203 750 Delete type=2 #541
+2025/01/12-10:56:37.203 750 Delete type=2 #542
+2025/01/12-10:56:37.203 750 Delete type=2 #546
+2025/01/12-10:56:37.203 750 Delete type=2 #547
+2025/01/12-10:56:53.981 3100 Level-0 table #555: started
+2025/01/12-10:56:54.024 3100 Level-0 table #555: 1053974 bytes OK
+2025/01/12-10:56:54.025 3100 Delete type=0 #544
+2025/01/12-10:56:55.048 3100 Compacting 1@0 + 0@1 files
+2025/01/12-10:56:55.103 3100 Generated table #556@0: 20467 keys, 337288 bytes
+2025/01/12-10:56:55.125 3100 Generated table #557@0: 8177 keys, 256774 bytes
+2025/01/12-10:56:55.125 3100 Compacted 1@0 + 0@1 files => 594062 bytes
+2025/01/12-10:56:55.126 3100 compacted to: files[ 0 2 23 0 0 0 0 ]
+2025/01/12-10:56:56.111 3100 Compacting 1@1 + 3@2 files
+2025/01/12-10:56:56.311 3100 Generated table #558@1: 74432 keys, 2263819 bytes
+2025/01/12-10:56:56.363 3100 Generated table #559@1: 38212 keys, 2200640 bytes
+2025/01/12-10:56:56.444 3100 Generated table #560@1: 94748 keys, 2243688 bytes
+2025/01/12-10:56:56.447 3100 Generated table #561@1: 544 keys, 14744 bytes
+2025/01/12-10:56:56.447 3100 Compacted 1@1 + 3@2 files => 6722891 bytes
+2025/01/12-10:56:56.449 3100 compacted to: files[ 0 1 24 0 0 0 0 ]
+2025/01/12-10:56:56.449 3100 Delete type=2 #551
+2025/01/12-10:56:56.449 3100 Delete type=2 #552
+2025/01/12-10:56:56.449 3100 Delete type=2 #553
+2025/01/12-10:56:56.449 3100 Delete type=2 #555
+2025/01/12-10:56:56.449 3100 Delete type=2 #557
+2025/01/12-10:57:23.261 750 Compacting 1@1 + 2@2 files
+2025/01/12-10:57:23.345 750 Generated table #562@1: 42904 keys, 2210349 bytes
+2025/01/12-10:57:23.385 750 Generated table #563@1: 31670 keys, 2162368 bytes
+2025/01/12-10:57:23.385 750 Compacted 1@1 + 2@2 files => 4372717 bytes
+2025/01/12-10:57:23.386 750 compacted to: files[ 0 0 24 0 0 0 0 ]
+2025/01/12-10:57:23.387 750 Delete type=2 #548
+2025/01/12-10:57:23.387 750 Delete type=2 #549
+2025/01/12-10:57:23.387 750 Delete type=2 #556
+2025/01/12-10:57:23.627 3100 Level-0 table #565: started
+2025/01/12-10:57:23.641 3100 Level-0 table #565: 661968 bytes OK
+2025/01/12-10:57:23.642 3100 Delete type=0 #554
+2025/01/12-10:57:23.642 2fe0 Manual compaction at level-0 from '\x00\x16\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x17\x00\x00\x00' @ 0 : 0; will stop at '\x00\x17\x00\x00\x05' @ 2051186 : 1
+2025/01/12-10:57:23.643 2fe0 Compacting 1@0 + 0@1 files
+2025/01/12-10:57:23.653 2fe0 Generated table #566@0: 12965 keys, 109191 bytes
+2025/01/12-10:57:23.662 2fe0 Generated table #567@0: 11180 keys, 274043 bytes
+2025/01/12-10:57:23.662 2fe0 Compacted 1@0 + 0@1 files => 383234 bytes
+2025/01/12-10:57:23.663 2fe0 compacted to: files[ 0 2 24 0 0 0 0 ]
+2025/01/12-10:57:23.663 2fe0 Delete type=2 #565
+2025/01/12-10:57:23.663 2fe0 Manual compaction at level-0 from '\x00\x17\x00\x00\x05' @ 2051186 : 1 .. '\x00\x17\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:57:23.665 2fe0 Level-0 table #569: started
+2025/01/12-10:57:23.679 2fe0 Level-0 table #569: 690 bytes OK
+2025/01/12-10:57:23.680 2fe0 Delete type=0 #564
+2025/01/12-10:57:23.680 2fe0 Manual compaction at level-0 from '\x00\x17\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x18\x00\x00\x00' @ 0 : 0; will stop at '\x00\x17\x00\x00\x05' @ 2051224 : 0
+2025/01/12-10:57:23.680 2fe0 Compacting 1@0 + 2@1 files
+2025/01/12-10:57:23.687 2fe0 Generated table #570@0: 12973 keys, 109551 bytes
+2025/01/12-10:57:23.698 2fe0 Generated table #571@0: 11180 keys, 274106 bytes
+2025/01/12-10:57:23.698 2fe0 Compacted 1@0 + 2@1 files => 383657 bytes
+2025/01/12-10:57:23.699 2fe0 compacted to: files[ 0 2 24 0 0 0 0 ]
+2025/01/12-10:57:23.699 2fe0 Delete type=2 #569
+2025/01/12-10:57:23.700 2fe0 Manual compaction at level-0 from '\x00\x17\x00\x00\x05' @ 2051224 : 0 .. '\x00\x18\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/01/12-10:57:23.704 3100 Compacting 1@1 + 4@2 files
+2025/01/12-10:57:23.763 3100 Generated table #572@1: 72581 keys, 2263031 bytes
+2025/01/12-10:57:23.797 3100 Generated table #573@1: 36556 keys, 2195110 bytes
+2025/01/12-10:57:23.865 3100 Generated table #574@1: 94642 keys, 2244894 bytes
+2025/01/12-10:57:23.874 3100 Generated table #575@1: 11071 keys, 262793 bytes
+2025/01/12-10:57:23.875 3100 Compacted 1@1 + 4@2 files => 6965828 bytes
+2025/01/12-10:57:23.875 3100 compacted to: files[ 0 1 24 0 0 0 0 ]
+2025/01/12-10:57:23.876 3100 Delete type=2 #558
+2025/01/12-10:57:23.876 3100 Delete type=2 #559
+2025/01/12-10:57:23.876 3100 Delete type=2 #560
+2025/01/12-10:57:23.876 3100 Delete type=2 #561
+2025/01/12-10:57:23.876 3100 Delete type=2 #566
+2025/01/12-10:57:23.876 3100 Delete type=2 #567
+2025/01/12-10:57:23.876 3100 Delete type=2 #571
+2025/01/12-10:57:28.385 750 Compacting 1@1 + 1@2 files
+2025/01/12-10:57:28.492 750 Generated table #576@1: 42838 keys, 2210239 bytes
+2025/01/12-10:57:28.503 750 Generated table #577@1: 74 keys, 1724 bytes
+2025/01/12-10:57:28.503 750 Compacted 1@1 + 1@2 files => 2211963 bytes
+2025/01/12-10:57:28.504 750 compacted to: files[ 0 0 25 0 0 0 0 ]
+2025/01/12-10:57:28.504 750 Delete type=2 #562
+2025/01/12-10:57:28.504 750 Delete type=2 #570
+2025/01/12-10:57:57.919 3100 Level-0 table #579: started
+2025/01/12-10:57:57.980 3100 Level-0 table #579: 1051256 bytes OK
+2025/01/12-10:57:57.982 3100 Delete type=0 #568
+2025/01/12-10:57:59.005 3100 Compacting 1@0 + 0@1 files
+2025/01/12-10:57:59.050 3100 Generated table #580@0: 20061 keys, 171258 bytes
+2025/01/12-10:57:59.085 3100 Generated table #581@0: 17467 keys, 451271 bytes
+2025/01/12-10:57:59.086 3100 Compacted 1@0 + 0@1 files => 622529 bytes
+2025/01/12-10:57:59.087 3100 compacted to: files[ 0 2 25 0 0 0 0 ]
+2025/01/12-10:57:59.087 3100 Delete type=2 #579
+2025/01/12-10:58:00.086 3100 Compacting 1@1 + 4@2 files
+2025/01/12-10:58:00.189 3100 Generated table #582@1: 71010 keys, 2263559 bytes
+2025/01/12-10:58:00.230 3100 Generated table #583@1: 32740 keys, 2187751 bytes
+2025/01/12-10:58:00.299 3100 Generated table #584@1: 94602 keys, 2243355 bytes
+2025/01/12-10:58:00.334 3100 Generated table #585@1: 30315 keys, 718036 bytes
+2025/01/12-10:58:00.334 3100 Compacted 1@1 + 4@2 files => 7412701 bytes
+2025/01/12-10:58:00.335 3100 compacted to: files[ 0 1 25 0 0 0 0 ]
+2025/01/12-10:58:00.335 3100 Delete type=2 #572
+2025/01/12-10:58:00.335 3100 Delete type=2 #573
+2025/01/12-10:58:00.335 3100 Delete type=2 #574
+2025/01/12-10:58:00.335 3100 Delete type=2 #575
+2025/01/12-10:58:00.335 3100 Delete type=2 #581
+2025/01/12-10:58:15.428 750 Level-0 table #587: started
+2025/01/12-10:58:15.455 750 Level-0 table #587: 1113222 bytes OK
+2025/01/12-10:58:15.456 750 Delete type=0 #578
+2025/01/12-10:58:15.546 750 Compacting 1@0 + 1@1 files
+2025/01/12-10:58:15.599 750 Generated table #588@0: 41304 keys, 399496 bytes
+2025/01/12-10:58:15.618 750 Generated table #589@0: 18783 keys, 527338 bytes
+2025/01/12-10:58:15.618 750 Compacted 1@0 + 1@1 files => 926834 bytes
+2025/01/12-10:58:15.619 750 compacted to: files[ 0 2 25 0 0 0 0 ]
+2025/01/12-10:58:15.619 750 Delete type=2 #580
+2025/01/12-10:58:15.619 750 Delete type=2 #587
+2025/01/12-10:58:16.599 750 Compacting 1@1 + 4@2 files
+2025/01/12-10:58:16.684 750 Generated table #590@1: 71010 keys, 2263473 bytes
+2025/01/12-10:58:16.729 750 Generated table #591@1: 26272 keys, 2178730 bytes
+2025/01/12-10:58:16.811 750 Generated table #592@1: 95389 keys, 2246027 bytes
+2025/01/12-10:58:16.843 750 Generated table #593@1: 52853 keys, 1255324 bytes
+2025/01/12-10:58:16.843 750 Compacted 1@1 + 4@2 files => 7943554 bytes
+2025/01/12-10:58:16.844 750 compacted to: files[ 0 1 25 0 0 0 0 ]
+2025/01/12-10:58:16.845 750 Delete type=2 #582
+2025/01/12-10:58:16.845 750 Delete type=2 #583
+2025/01/12-10:58:16.845 750 Delete type=2 #584
+2025/01/12-10:58:16.845 750 Delete type=2 #585
+2025/01/12-10:58:16.845 750 Delete type=2 #589
+2025/01/12-10:58:40.375 750 Level-0 table #595: started
+2025/01/12-10:58:40.396 750 Level-0 table #595: 960984 bytes OK
+2025/01/12-10:58:40.397 750 Delete type=0 #586
+2025/01/12-10:58:41.138 3100 Compacting 1@0 + 1@1 files
+2025/01/12-10:58:41.239 3100 Generated table #596@0: 58808 keys, 490738 bytes
+2025/01/12-10:58:41.259 3100 Generated table #597@0: 15811 keys, 413385 bytes
+2025/01/12-10:58:41.259 3100 Compacted 1@0 + 1@1 files => 904123 bytes
+2025/01/12-10:58:41.260 3100 compacted to: files[ 0 2 25 0 0 0 0 ]
+2025/01/12-10:58:41.260 3100 Delete type=2 #588
+2025/01/12-10:58:41.260 3100 Delete type=2 #595
+2025/01/12-10:58:42.199 3100 Compacting 1@1 + 4@2 files
+2025/01/12-10:58:42.313 3100 Generated table #598@1: 69223 keys, 2262888 bytes
+2025/01/12-10:58:42.343 3100 Generated table #599@1: 22633 keys, 2172877 bytes
+2025/01/12-10:58:42.442 3100 Generated table #600@1: 96497 keys, 2247295 bytes
+2025/01/12-10:58:42.492 3100 Generated table #601@1: 66867 keys, 1586804 bytes
+2025/01/12-10:58:42.492 3100 Compacted 1@1 + 4@2 files => 8269864 bytes
+2025/01/12-10:58:42.494 3100 compacted to: files[ 0 1 25 0 0 0 0 ]
+2025/01/12-10:58:42.494 3100 Delete type=2 #590
+2025/01/12-10:58:42.494 3100 Delete type=2 #591
+2025/01/12-10:58:42.494 3100 Delete type=2 #592
+2025/01/12-10:58:42.494 3100 Delete type=2 #593
+2025/01/12-10:58:42.494 3100 Delete type=2 #597
+2025/01/12-10:59:13.968 2fe0 Compacting 1@1 + 1@2 files
+2025/01/12-10:59:14.023 2fe0 Generated table #602@1: 42772 keys, 2209150 bytes
+2025/01/12-10:59:14.031 2fe0 Generated table #603@1: 161 keys, 4077 bytes
+2025/01/12-10:59:14.031 2fe0 Compacted 1@1 + 1@2 files => 2213227 bytes
+2025/01/12-10:59:14.032 2fe0 compacted to: files[ 0 0 26 0 0 0 0 ]
+2025/01/12-10:59:14.032 2fe0 Delete type=2 #576
+2025/01/12-10:59:14.032 2fe0 Delete type=2 #596
+2025/01/12-10:59:17.216 3100 Level-0 table #605: started
+2025/01/12-10:59:17.250 3100 Level-0 table #605: 960063 bytes OK
+2025/01/12-10:59:17.251 3100 Delete type=0 #594
+2025/01/12-10:59:17.258 3100 Compacting 1@0 + 0@1 files
+2025/01/12-10:59:17.281 3100 Generated table #606@0: 17998 keys, 153537 bytes
+2025/01/12-10:59:17.296 3100 Generated table #607@0: 15954 keys, 417366 bytes
+2025/01/12-10:59:17.296 3100 Compacted 1@0 + 0@1 files => 570903 bytes
+2025/01/12-10:59:17.297 3100 compacted to: files[ 0 2 26 0 0 0 0 ]
+2025/01/12-10:59:17.297 3100 Delete type=2 #605
+2025/01/12-10:59:18.281 3100 Compacting 1@1 + 4@2 files
+2025/01/12-10:59:18.409 3100 Generated table #608@1: 67674 keys, 2261756 bytes
+2025/01/12-10:59:18.462 3100 Generated table #609@1: 19315 keys, 2167914 bytes
+2025/01/12-10:59:18.521 3100 Generated table #610@1: 97510 keys, 2248677 bytes
+2025/01/12-10:59:18.566 3100 Generated table #611@1: 81130 keys, 1918835 bytes
+2025/01/12-10:59:18.566 3100 Compacted 1@1 + 4@2 files => 8597182 bytes
+2025/01/12-10:59:18.567 3100 compacted to: files[ 0 1 26 0 0 0 0 ]
+2025/01/12-10:59:18.568 3100 Delete type=2 #598
+2025/01/12-10:59:18.568 3100 Delete type=2 #599
+2025/01/12-10:59:18.568 3100 Delete type=2 #600
+2025/01/12-10:59:18.568 3100 Delete type=2 #601
+2025/01/12-10:59:18.568 3100 Delete type=2 #607
+2025/01/12-11:00:00.263 750 Level-0 table #613: started
+2025/01/12-11:00:00.299 750 Level-0 table #613: 1037278 bytes OK
+2025/01/12-11:00:00.300 750 Delete type=0 #604
+2025/01/12-11:00:01.324 3100 Compacting 1@0 + 1@1 files
+2025/01/12-11:00:01.386 3100 Generated table #614@0: 37907 keys, 318182 bytes
+2025/01/12-11:00:01.400 3100 Generated table #615@0: 17189 keys, 458649 bytes
+2025/01/12-11:00:01.400 3100 Compacted 1@0 + 1@1 files => 776831 bytes
+2025/01/12-11:00:01.400 3100 compacted to: files[ 0 2 26 0 0 0 0 ]
+2025/01/12-11:00:01.401 3100 Delete type=2 #606
+2025/01/12-11:00:01.401 3100 Delete type=2 #613
+2025/01/12-11:00:04.606 3100 Compacting 1@1 + 3@2 files
+2025/01/12-11:00:04.641 3100 Generated table #616@1: 11932 keys, 2158719 bytes
+2025/01/12-11:00:04.713 3100 Generated table #617@1: 100809 keys, 2251075 bytes
+2025/01/12-11:00:04.793 3100 Generated table #618@1: 95701 keys, 2245919 bytes
+2025/01/12-11:00:04.799 3100 Generated table #619@1: 6700 keys, 157608 bytes
+2025/01/12-11:00:04.799 3100 Compacted 1@1 + 3@2 files => 6813321 bytes
+2025/01/12-11:00:04.800 3100 compacted to: files[ 0 1 27 0 0 0 0 ]
+2025/01/12-11:00:04.801 3100 Delete type=2 #609
+2025/01/12-11:00:04.801 3100 Delete type=2 #610
+2025/01/12-11:00:04.801 3100 Delete type=2 #611
+2025/01/12-11:00:04.801 3100 Delete type=2 #615
